@@ -7,7 +7,7 @@ module.exports = mod;
 }),
 "[project]/src/app/icon.svg (static in ecmascript, tag client)", ((__turbopack_context__) => {
 
-__turbopack_context__.v("/portfolio/_next/static/media/icon.1xnvsy_i1m669.svg" + (globalThis["NEXT_CLIENT_ASSET_SUFFIX"] || ''));}),
+__turbopack_context__.v("/portfolio/_next/static/media/icon.3bsbyf4eqx7g_.svg" + (globalThis["NEXT_CLIENT_ASSET_SUFFIX"] || ''));}),
 "[project]/src/app/icon.svg.mjs { IMAGE => \"[project]/src/app/icon.svg (static in ecmascript, tag client)\" } [app-rsc] (structured image object, ecmascript)", ((__turbopack_context__) => {
 "use strict";
 
@@ -1106,21 +1106,21 @@ const layers = [
     {
         y: 195,
         fill: 'data-plate',
-        stroke: '#4a8a77',
+        stroke: '#476792',
         label: 'Database',
         tech: 'MySQL'
     },
     {
         y: 125,
         fill: 'api-plate',
-        stroke: '#5aac8f',
+        stroke: '#5e83b9',
         label: 'Backend',
         tech: 'Laravel'
     },
     {
         y: 55,
         fill: 'ui-plate',
-        stroke: '#9eecd0',
+        stroke: '#8caee0',
         label: 'Frontend',
         tech: 'Next.js'
     }
@@ -1159,7 +1159,7 @@ function Stack() {
                                 y2: "1",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("stop", {
-                                        stopColor: "#44836e"
+                                        stopColor: "#345585"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/Stack.tsx",
                                         lineNumber: 23,
@@ -1167,7 +1167,7 @@ function Stack() {
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("stop", {
                                         offset: ".63",
-                                        stopColor: "#224f40"
+                                        stopColor: "#203854"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/Stack.tsx",
                                         lineNumber: 24,
@@ -1175,7 +1175,7 @@ function Stack() {
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("stop", {
                                         offset: "1",
-                                        stopColor: "#3d715c"
+                                        stopColor: "#2b4b76"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/Stack.tsx",
                                         lineNumber: 25,
@@ -1193,7 +1193,7 @@ function Stack() {
                                 y2: ".85",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("stop", {
-                                        stopColor: "#345e50"
+                                        stopColor: "#30547e"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/Stack.tsx",
                                         lineNumber: 28,
@@ -1201,7 +1201,7 @@ function Stack() {
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("stop", {
                                         offset: "1",
-                                        stopColor: "#19382e"
+                                        stopColor: "#1a334f"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/Stack.tsx",
                                         lineNumber: 29,
@@ -1219,7 +1219,7 @@ function Stack() {
                                 y2: "1",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("stop", {
-                                        stopColor: "#284d41"
+                                        stopColor: "#254466"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/Stack.tsx",
                                         lineNumber: 32,
@@ -1227,7 +1227,7 @@ function Stack() {
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("stop", {
                                         offset: "1",
-                                        stopColor: "#172e29"
+                                        stopColor: "#172d49"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/Stack.tsx",
                                         lineNumber: 33,
@@ -1247,7 +1247,7 @@ function Stack() {
                                 patternTransform: "matrix(1 .48 -1 .48 0 0)",
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                     d: "M17 0H0V17",
-                                    stroke: "#ccffe3",
+                                    stroke: "#d3e7ff",
                                     strokeWidth: ".8",
                                     opacity: ".34",
                                     fill: "none"
@@ -1269,7 +1269,7 @@ function Stack() {
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("g", {
                         fill: "none",
-                        stroke: "#527466",
+                        stroke: "#516e93",
                         strokeDasharray: "3 5",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                             d: "M67 124v144m134-205v144m135-80v142m-135-78v145"
@@ -1298,7 +1298,7 @@ function Stack() {
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                     d: "M64 65 201 132 336 65v10l-135 67L64 75Z",
-                                    fill: "#162c24",
+                                    fill: "#152940",
                                     stroke: stroke,
                                     strokeLinejoin: "round"
                                 }, void 0, false, {
@@ -1346,7 +1346,7 @@ function Stack() {
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                     d: "m324 62 17-9h18",
-                                    stroke: "#7aa38d",
+                                    stroke: "#7797bf",
                                     fill: "none"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/Stack.tsx",
@@ -1357,7 +1357,7 @@ function Stack() {
                                     cx: "324",
                                     cy: "62",
                                     r: "2.4",
-                                    fill: "#b0f2cd"
+                                    fill: "#b1d7ff"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/Stack.tsx",
                                     lineNumber: 73,
@@ -1366,7 +1366,7 @@ function Stack() {
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("text", {
                                     x: "365",
                                     y: "54",
-                                    fill: "#d8e6dc",
+                                    fill: "#deebff",
                                     fontSize: "13",
                                     fontWeight: "550",
                                     children: label
@@ -1378,7 +1378,7 @@ function Stack() {
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("text", {
                                     x: "365",
                                     y: "70",
-                                    fill: "#90a99c",
+                                    fill: "#a0b6d4",
                                     fontFamily: "monospace",
                                     fontSize: "11",
                                     children: tech
@@ -1396,7 +1396,7 @@ function Stack() {
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("g", {
                         transform: "matrix(1 .48 -1 .48 199 65)",
                         fill: "none",
-                        stroke: "#c6ffda",
+                        stroke: "#d1e9ff",
                         strokeWidth: "5.5",
                         strokeLinecap: "round",
                         strokeLinejoin: "round",

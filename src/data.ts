@@ -8,7 +8,17 @@ export const status = process.env.NEXT_PUBLIC_PROFILE_STATUS || ''
 export const skills = [
   {
     name: 'Frontend development',
-    tools: ['HTML5', 'CSS', 'JavaScript', 'TypeScript', 'Vue.js', 'Nuxt.js', 'React', 'Next.js', 'Tailwind CSS'],
+    tools: [
+      'HTML5',
+      'CSS',
+      'JavaScript',
+      'TypeScript',
+      'Vue.js',
+      'Nuxt.js',
+      'React',
+      'Next.js',
+      'Tailwind CSS',
+    ],
   },
   { name: 'Backend development', tools: ['PHP', 'Laravel', 'Java', 'Spring Boot', 'REST APIs'] },
   {
@@ -32,9 +42,8 @@ export const skills = [
   },
 ]
 
-export type Project = {
+export type ProjectOverview = {
   slug: string
-  group: 'retail' | 'rms' | 'portfolio'
   name: string
   category: string
   summary: string
@@ -42,6 +51,12 @@ export type Project = {
   status?: string
   categories: string[]
   tech: string[]
+  repo?: string
+  demo?: { href: string; label: string }
+}
+
+export type Project = ProjectOverview & {
+  group: 'retail' | 'rms' | 'portfolio'
   features: string[]
   work: string[]
   problem: string
@@ -50,22 +65,23 @@ export type Project = {
   data: string
   takeaway: string
   deployment?: string
-  repo?: string
-  demo?: string
 }
 
-export const projects: Project[] = [
+const managementStack = ['Next.js', 'TypeScript', 'Tailwind CSS', 'Laravel', 'MySQL', 'Docker']
+const vueStack = ['Vue 3', 'Nuxt.js', 'Tailwind CSS']
+
+export const featuredProjects: (ProjectOverview | Project)[] = [
   {
     slug: 'retail-management',
     group: 'retail',
     name: 'Retail Management System',
     category: 'Retail operations',
-    role: 'Full-stack development',
+    role: 'Full-stack development & DevOps',
     status: 'In development',
-    categories: ['Full-Stack', 'Frontend', 'Backend'],
+    categories: ['Full-Stack', 'Frontend', 'Backend', 'Deployment'],
     summary:
       'A shared workspace for branch teams to manage products, ring up sales, and track orders from one dashboard.',
-    tech: ['Laravel', 'Next.js', 'TypeScript', 'MySQL'],
+    tech: managementStack,
     features: [
       'Sales dashboard',
       'Product catalog',
@@ -80,6 +96,7 @@ export const projects: Project[] = [
       'Designed the system architecture and database structure.',
       'Developed the Laravel REST APIs, authentication, and business logic.',
       'Built reusable Next.js interfaces in TypeScript.',
+      'Handled DevOps for the retail application.',
     ],
     takeaway:
       'A sales total needs context. The branch dashboard and the company-wide report give the same kinds of records different scopes, so the interface needs to make that scope visible.',
@@ -96,10 +113,10 @@ export const projects: Project[] = [
     group: 'rms',
     name: 'Restaurant Management System',
     category: 'Hospitality software',
-    role: 'Frontend & API integration',
-    categories: ['Full-Stack', 'Frontend', 'Integration'],
+    role: 'Frontend, API integration & DevOps',
+    categories: ['Full-Stack', 'Frontend', 'Integration', 'Deployment'],
     summary: 'A restaurant workspace that connects table service, orders, inventory, and payment collection.',
-    tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Laravel', 'MySQL'],
+    tech: managementStack,
     features: [
       'Point of sale',
       'Table management',
@@ -113,6 +130,7 @@ export const projects: Project[] = [
       'Designed and developed the frontend interfaces.',
       'Implemented application features and connected them to backend APIs.',
       'Worked on the system structure and user experience.',
+      'Handled DevOps for the restaurant application.',
     ],
     takeaway:
       'Table selection, order entry, and payment form one service flow. Keeping the current table and order visible helps staff check what they are about to charge.',
@@ -123,6 +141,36 @@ export const projects: Project[] = [
     architecture:
       'Next.js and TypeScript power the interfaces, with Tailwind CSS for styling. The frontend integrates with Laravel APIs backed by MySQL.',
     data: 'The application works with tables, menu items, stock, orders, and payments. The management views expose these records to restaurant staff.',
+  },
+  {
+    slug: 'lms',
+    name: 'LMS',
+    category: 'Web application',
+    role: 'Frontend development',
+    categories: ['Frontend'],
+    summary:
+      'I developed the LMS frontend in Nuxt.js, shaping the page layouts and navigation around how people move from one task to the next.',
+    tech: vueStack,
+  },
+  {
+    slug: 'personal-finance-management',
+    name: 'Personal Finance Management',
+    category: 'Personal finance',
+    role: 'Frontend development & API integration',
+    categories: ['Frontend', 'Integration'],
+    summary:
+      'I built the personal finance interface in Vue 3 and connected it to the application’s API. My work brought financial records from the backend into the screens people use to review their finances.',
+    tech: vueStack,
+  },
+  {
+    slug: 'accounting-ui',
+    name: 'Accounting UI',
+    category: 'Accounting',
+    role: 'Frontend development',
+    categories: ['Frontend'],
+    summary:
+      'I built the accounting interface around two everyday tasks, entering money borrowed and recording repayments. I used Vue 3 and Vite to give each task its own clear entry flow.',
+    tech: [...vueStack, 'Vite'],
   },
   {
     slug: 'developer-portfolio',
@@ -158,9 +206,11 @@ export const projects: Project[] = [
     takeaway:
       'GitHub Pages serves this project under /portfolio/. Testing links and downloads at that same path catches mistakes that a root-only preview would miss.',
     repo: github + '/portfolio',
-    demo: 'https://vinseylaorn.github.io/portfolio/',
+    demo: { href: basePath + '/#home', label: 'View portfolio' },
   },
 ]
+
+export const projects = featuredProjects.filter((project): project is Project => 'group' in project)
 
 export const experience = [
   {

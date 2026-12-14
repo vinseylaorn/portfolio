@@ -3,11 +3,13 @@
 import { useState } from 'react'
 import { ArrowUpRight } from 'lucide-react'
 import ProjectGallery from './ProjectGallery'
-import { basePath, projects } from '../data'
+import { basePath, featuredProjects } from '../data'
 
 export default function Projects() {
   const [filter, setFilter] = useState('All')
-  const matching = projects.filter((project) => filter === 'All' || project.categories.includes(filter))
+  const matching = featuredProjects.filter(
+    (project) => filter === 'All' || project.categories.includes(filter),
+  )
 
   return (
     <>
@@ -24,10 +26,13 @@ export default function Projects() {
       <div className="project-grid">
         {matching.map((project) => (
           <article
-            className={'project-card' + (project.group === 'portfolio' ? ' portfolio-card' : '')}
+            id={project.slug}
+            className={
+              'project-card' + ('group' in project && project.group === 'portfolio' ? ' portfolio-card' : '')
+            }
             key={project.slug}
           >
-            <ProjectGallery group={project.group} />
+            {'group' in project && <ProjectGallery group={project.group} />}
             <div className="project-copy">
               <div className="project-meta">
                 <span>{project.category}</span>
@@ -43,17 +48,19 @@ export default function Projects() {
               {project.repo && (
                 <div className="project-links">
                   <a href={project.repo}>GitHub repository</a>
-                  {project.demo && <a href={project.demo}>Live site</a>}
+                  {project.demo && <a href={project.demo.href}>{project.demo.label}</a>}
                 </div>
               )}
               <div className="project-bottom">
                 <span>{project.role}</span>
-                <a
-                  href={basePath + '/projects/' + project.slug + '/'}
-                  aria-label={'View case study for ' + project.name}
-                >
-                  View case study <ArrowUpRight size={16} />
-                </a>
+                {'group' in project && (
+                  <a
+                    href={basePath + '/projects/' + project.slug + '/'}
+                    aria-label={'View case study for ' + project.name}
+                  >
+                    View case study <ArrowUpRight size={16} />
+                  </a>
+                )}
               </div>
             </div>
           </article>

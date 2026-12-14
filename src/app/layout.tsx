@@ -1,7 +1,7 @@
 import './globals.css'
 import type { Metadata } from 'next'
 import localFont from 'next/font/local'
-import { github, telegram } from '../data'
+import { basePath, github, telegram } from '../data'
 import { absoluteUrl, siteUrl } from '../site'
 
 const sans = localFont({
@@ -54,13 +54,11 @@ const person = {
   homeLocation: { '@type': 'Place', name: 'Phnom Penh, Cambodia' },
 }
 
-const restoreTheme = `try{const theme=localStorage.getItem('portfolio-theme');if(theme==='dark'||theme==='light')document.documentElement.dataset.theme=theme}catch{}`
-
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning className={sans.variable + ' ' + mono.variable}>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: restoreTheme }} />
+        <script src={basePath + '/theme.js'} async blocking="render" />
       </head>
       <body>
         <script

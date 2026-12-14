@@ -112,7 +112,7 @@ export default async function CaseStudy(props: ProjectPageProps) {
               <h2>Project links</h2>
               <div className="project-links">
                 <a href={project.repo}>GitHub repository</a>
-                {project.demo && <a href={project.demo}>Live site</a>}
+                {project.demo && <a href={project.demo.href}>{project.demo.label}</a>}
               </div>
             </section>
           )}

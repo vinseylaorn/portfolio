@@ -881,7 +881,7 @@ var _s = __turbopack_context__.k.signature();
 function Projects() {
     _s();
     const [filter, setFilter] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])('All');
-    const matching = __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["projects"].filter((project)=>filter === 'All' || project.categories.includes(filter));
+    const matching = __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["featuredProjects"].filter((project)=>filter === 'All' || project.categories.includes(filter));
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -901,12 +901,12 @@ function Projects() {
                         children: category
                     }, category, false, {
                         fileName: "[project]/src/components/Projects.tsx",
-                        lineNumber: 16,
+                        lineNumber: 18,
                         columnNumber: 11
                     }, this))
             }, void 0, false, {
                 fileName: "[project]/src/components/Projects.tsx",
-                lineNumber: 14,
+                lineNumber: 16,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -918,20 +918,21 @@ function Projects() {
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/Projects.tsx",
-                lineNumber: 21,
+                lineNumber: 23,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "project-grid",
                 children: matching.map((project)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("article", {
-                        className: 'project-card' + (project.group === 'portfolio' ? ' portfolio-card' : ''),
+                        id: project.slug,
+                        className: 'project-card' + ('group' in project && project.group === 'portfolio' ? ' portfolio-card' : ''),
                         children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ProjectGallery$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                            'group' in project && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ProjectGallery$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                                 group: project.group
                             }, void 0, false, {
                                 fileName: "[project]/src/components/Projects.tsx",
-                                lineNumber: 30,
-                                columnNumber: 13
+                                lineNumber: 35,
+                                columnNumber: 36
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: "project-copy",
@@ -943,7 +944,7 @@ function Projects() {
                                                 children: project.category
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/Projects.tsx",
-                                                lineNumber: 33,
+                                                lineNumber: 38,
                                                 columnNumber: 17
                                             }, this),
                                             project.status && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -951,27 +952,27 @@ function Projects() {
                                                 children: project.status
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/Projects.tsx",
-                                                lineNumber: 34,
+                                                lineNumber: 39,
                                                 columnNumber: 36
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/Projects.tsx",
-                                        lineNumber: 32,
+                                        lineNumber: 37,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                         children: project.name
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/Projects.tsx",
-                                        lineNumber: 36,
+                                        lineNumber: 41,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                         children: project.summary
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/Projects.tsx",
-                                        lineNumber: 37,
+                                        lineNumber: 42,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -980,12 +981,12 @@ function Projects() {
                                                 children: tool
                                             }, tool, false, {
                                                 fileName: "[project]/src/components/Projects.tsx",
-                                                lineNumber: 40,
+                                                lineNumber: 45,
                                                 columnNumber: 19
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/Projects.tsx",
-                                        lineNumber: 38,
+                                        lineNumber: 43,
                                         columnNumber: 15
                                     }, this),
                                     project.repo && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -996,21 +997,21 @@ function Projects() {
                                                 children: "GitHub repository"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/Projects.tsx",
-                                                lineNumber: 45,
+                                                lineNumber: 50,
                                                 columnNumber: 19
                                             }, this),
                                             project.demo && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                href: project.demo,
-                                                children: "Live site"
+                                                href: project.demo.href,
+                                                children: project.demo.label
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/Projects.tsx",
-                                                lineNumber: 46,
+                                                lineNumber: 51,
                                                 columnNumber: 36
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/Projects.tsx",
-                                        lineNumber: 44,
+                                        lineNumber: 49,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1020,10 +1021,10 @@ function Projects() {
                                                 children: project.role
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/Projects.tsx",
-                                                lineNumber: 50,
+                                                lineNumber: 55,
                                                 columnNumber: 17
                                             }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                            'group' in project && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                                 href: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["basePath"] + '/projects/' + project.slug + '/',
                                                 "aria-label": 'View case study for ' + project.name,
                                                 children: [
@@ -1032,42 +1033,42 @@ function Projects() {
                                                         size: 16
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/Projects.tsx",
-                                                        lineNumber: 55,
-                                                        columnNumber: 35
+                                                        lineNumber: 61,
+                                                        columnNumber: 37
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/Projects.tsx",
-                                                lineNumber: 51,
-                                                columnNumber: 17
+                                                lineNumber: 57,
+                                                columnNumber: 19
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/Projects.tsx",
-                                        lineNumber: 49,
+                                        lineNumber: 54,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/Projects.tsx",
-                                lineNumber: 31,
+                                lineNumber: 36,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, project.slug, true, {
                         fileName: "[project]/src/components/Projects.tsx",
-                        lineNumber: 26,
+                        lineNumber: 28,
                         columnNumber: 11
                     }, this))
             }, void 0, false, {
                 fileName: "[project]/src/components/Projects.tsx",
-                lineNumber: 24,
+                lineNumber: 26,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/Projects.tsx",
-        lineNumber: 13,
+        lineNumber: 15,
         columnNumber: 5
     }, this);
 }
@@ -1203,6 +1204,8 @@ __turbopack_context__.s([
     ()=>email,
     "experience",
     ()=>experience,
+    "featuredProjects",
+    ()=>featuredProjects,
     "github",
     ()=>github,
     "projects",
@@ -1292,26 +1295,35 @@ const skills = [
         ]
     }
 ];
-const projects = [
+const managementStack = [
+    'Next.js',
+    'TypeScript',
+    'Tailwind CSS',
+    'Laravel',
+    'MySQL',
+    'Docker'
+];
+const vueStack = [
+    'Vue 3',
+    'Nuxt.js',
+    'Tailwind CSS'
+];
+const featuredProjects = [
     {
         slug: 'retail-management',
         group: 'retail',
         name: 'Retail Management System',
         category: 'Retail operations',
-        role: 'Full-stack development',
+        role: 'Full-stack development & DevOps',
         status: 'In development',
         categories: [
             'Full-Stack',
             'Frontend',
-            'Backend'
+            'Backend',
+            'Deployment'
         ],
         summary: 'A shared workspace for branch teams to manage products, ring up sales, and track orders from one dashboard.',
-        tech: [
-            'Laravel',
-            'Next.js',
-            'TypeScript',
-            'MySQL'
-        ],
+        tech: managementStack,
         features: [
             'Sales dashboard',
             'Product catalog',
@@ -1325,7 +1337,8 @@ const projects = [
         work: [
             'Designed the system architecture and database structure.',
             'Developed the Laravel REST APIs, authentication, and business logic.',
-            'Built reusable Next.js interfaces in TypeScript.'
+            'Built reusable Next.js interfaces in TypeScript.',
+            'Handled DevOps for the retail application.'
         ],
         takeaway: 'A sales total needs context. The branch dashboard and the company-wide report give the same kinds of records different scopes, so the interface needs to make that scope visible.',
         problem: 'A cashier needs to take an order at one branch. A manager needs to understand sales across branches. Both depend on the same product and order records.',
@@ -1338,20 +1351,15 @@ const projects = [
         group: 'rms',
         name: 'Restaurant Management System',
         category: 'Hospitality software',
-        role: 'Frontend & API integration',
+        role: 'Frontend, API integration & DevOps',
         categories: [
             'Full-Stack',
             'Frontend',
-            'Integration'
+            'Integration',
+            'Deployment'
         ],
         summary: 'A restaurant workspace that connects table service, orders, inventory, and payment collection.',
-        tech: [
-            'Next.js',
-            'TypeScript',
-            'Tailwind CSS',
-            'Laravel',
-            'MySQL'
-        ],
+        tech: managementStack,
         features: [
             'Point of sale',
             'Table management',
@@ -1364,13 +1372,51 @@ const projects = [
         work: [
             'Designed and developed the frontend interfaces.',
             'Implemented application features and connected them to backend APIs.',
-            'Worked on the system structure and user experience.'
+            'Worked on the system structure and user experience.',
+            'Handled DevOps for the restaurant application.'
         ],
         takeaway: 'Table selection, order entry, and payment form one service flow. Keeping the current table and order visible helps staff check what they are about to charge.',
         problem: 'Taking a table order involves finding the table, selecting menu items, and collecting payment. Staff need to carry the order through each step.',
         solution: 'The POS interface connects table selection, order entry, and payment. A separate management interface brings menu items, stock, and reports together.',
         architecture: 'Next.js and TypeScript power the interfaces, with Tailwind CSS for styling. The frontend integrates with Laravel APIs backed by MySQL.',
         data: 'The application works with tables, menu items, stock, orders, and payments. The management views expose these records to restaurant staff.'
+    },
+    {
+        slug: 'lms',
+        name: 'LMS',
+        category: 'Web application',
+        role: 'Frontend development',
+        categories: [
+            'Frontend'
+        ],
+        summary: 'I developed the LMS frontend in Nuxt.js, shaping the page layouts and navigation around how people move from one task to the next.',
+        tech: vueStack
+    },
+    {
+        slug: 'personal-finance-management',
+        name: 'Personal Finance Management',
+        category: 'Personal finance',
+        role: 'Frontend development & API integration',
+        categories: [
+            'Frontend',
+            'Integration'
+        ],
+        summary: 'I built the personal finance interface in Vue 3 and connected it to the application’s API. My work brought financial records from the backend into the screens people use to review their finances.',
+        tech: vueStack
+    },
+    {
+        slug: 'accounting-ui',
+        name: 'Accounting UI',
+        category: 'Accounting',
+        role: 'Frontend development',
+        categories: [
+            'Frontend'
+        ],
+        summary: 'I built the accounting interface around two everyday tasks, entering money borrowed and recording repayments. I used Vue 3 and Vite to give each task its own clear entry flow.',
+        tech: [
+            ...vueStack,
+            'Vite'
+        ]
     },
     {
         slug: 'developer-portfolio',
@@ -1408,9 +1454,13 @@ const projects = [
         deployment: 'On a push to main or a manual run, GitHub Actions installs the locked dependencies with npm ci on Node.js 22, builds the static site, and uploads the out directory. A deployment job publishes that artifact to GitHub Pages.',
         takeaway: 'GitHub Pages serves this project under /portfolio/. Testing links and downloads at that same path catches mistakes that a root-only preview would miss.',
         repo: github + '/portfolio',
-        demo: 'https://vinseylaorn.github.io/portfolio/'
+        demo: {
+            href: basePath + '/#home',
+            label: 'View portfolio'
+        }
     }
 ];
+const projects = featuredProjects.filter((project)=>'group' in project);
 const experience = [
     {
         company: 'CamSME Solution',

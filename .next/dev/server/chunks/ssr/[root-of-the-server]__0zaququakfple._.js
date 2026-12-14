@@ -7,7 +7,7 @@ module.exports = mod;
 }),
 "[project]/src/app/icon.svg (static in ecmascript, tag client)", ((__turbopack_context__) => {
 
-__turbopack_context__.v("/portfolio/_next/static/media/icon.1xnvsy_i1m669.svg" + (globalThis["NEXT_CLIENT_ASSET_SUFFIX"] || ''));}),
+__turbopack_context__.v("/portfolio/_next/static/media/icon.3bsbyf4eqx7g_.svg" + (globalThis["NEXT_CLIENT_ASSET_SUFFIX"] || ''));}),
 "[project]/src/app/icon.svg.mjs { IMAGE => \"[project]/src/app/icon.svg (static in ecmascript, tag client)\" } [app-rsc] (structured image object, ecmascript)", ((__turbopack_context__) => {
 "use strict";
 
@@ -458,8 +458,8 @@ async function CaseStudy(props) {
                                                 columnNumber: 17
                                             }, this),
                                             project.demo && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                href: project.demo,
-                                                children: "Live site"
+                                                href: project.demo.href,
+                                                children: project.demo.label
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/projects/[slug]/page.tsx",
                                                 lineNumber: 115,
