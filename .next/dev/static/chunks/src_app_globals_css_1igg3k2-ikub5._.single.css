@@ -566,21 +566,13 @@ h3 {
   font-weight: 640;
 }
 
-.brand-icon {
-  width: 32px;
-  height: 32px;
-  color: var(--accent);
-  background: var(--tint);
-  border: 1px solid var(--accent);
-  border-radius: 8px;
-  place-items: center;
-  display: grid;
-}
-
-@supports (color: color-mix(in lab, red, red)) {
-  .brand-icon {
-    border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--line));
-  }
+.brand-avatar {
+  border: 1px solid var(--line);
+  object-fit: cover;
+  border-radius: 50%;
+  flex: none;
+  width: 36px;
+  height: 36px;
 }
 
 .brand-domain {
@@ -1695,9 +1687,9 @@ footer {
     font-size: 18px;
   }
 
-  .brand-icon {
-    width: 28px;
-    height: 28px;
+  .brand-avatar {
+    width: 32px;
+    height: 32px;
   }
 
   .header-cv {

@@ -577,26 +577,47 @@ const rms = [
         'Order summary and payment methods'
     ]
 ];
-const portfolio = [
-    [
-        'Original portfolio',
-        'The original home page with an introduction and portrait of Orn Vinseyla'
-    ],
-    [
-        'Redesign preview',
-        'Local preview of the redesigned home page with a layered architecture diagram'
-    ]
-];
 function ProjectGallery({ group, fullWidth = false }) {
-    _s();
-    const slides = {
-        retail,
-        rms,
-        portfolio
-    }[group];
-    const source = (i)=>__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["basePath"] + '/images/' + group + '/' + group + (i + 1) + '.webp';
-    const coverSources = __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["basePath"] + '/images/' + group + '/cover-720.webp 720w, ' + source(0) + (group === 'portfolio' ? ' 1440w' : ' 1800w');
     const sizes = fullWidth ? '(max-width: 1100px) 90vw, 1020px' : '(max-width: 760px) 90vw, (max-width: 1380px) 44vw, 610px';
+    if (group === 'portfolio') {
+        const dir = __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["basePath"] + '/images/portfolio/';
+        return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            className: "retail-gallery",
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                src: dir + 'portfolio1.webp',
+                srcSet: dir + 'cover-720.webp 720w, ' + dir + 'portfolio1.webp 1440w',
+                sizes: sizes,
+                alt: "Orn Vinseyla’s portfolio homepage with a three-layer system architecture diagram",
+                width: 1440,
+                height: 810,
+                loading: fullWidth ? 'eager' : 'lazy'
+            }, void 0, false, {
+                fileName: "[project]/src/components/ProjectGallery.tsx",
+                lineNumber: 53,
+                columnNumber: 9
+            }, this)
+        }, void 0, false, {
+            fileName: "[project]/src/components/ProjectGallery.tsx",
+            lineNumber: 52,
+            columnNumber: 7
+        }, this);
+    }
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(ScreenshotCarousel, {
+        group: group,
+        sizes: sizes,
+        fullWidth: fullWidth
+    }, void 0, false, {
+        fileName: "[project]/src/components/ProjectGallery.tsx",
+        lineNumber: 65,
+        columnNumber: 10
+    }, this);
+}
+_c = ProjectGallery;
+function ScreenshotCarousel({ group, sizes, fullWidth }) {
+    _s();
+    const slides = group === 'retail' ? retail : rms;
+    const source = (i)=>__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["basePath"] + '/images/' + group + '/' + group + (i + 1) + '.webp';
+    const coverSources = __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["basePath"] + '/images/' + group + '/cover-720.webp 720w, ' + source(0) + ' 1800w';
     const [frame, setFrame] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])({
         index: 0,
         previous: -1,
@@ -604,56 +625,56 @@ function ProjectGallery({ group, fullWidth = false }) {
     });
     const { index, previous, direction } = frame;
     const move = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useCallback"])({
-        "ProjectGallery.useCallback[move]": (offset)=>{
+        "ScreenshotCarousel.useCallback[move]": (offset)=>{
             setFrame({
-                "ProjectGallery.useCallback[move]": (current)=>({
+                "ScreenshotCarousel.useCallback[move]": (current)=>({
                         previous: current.index,
                         index: (current.index + offset + slides.length) % slides.length,
                         direction: offset
                     })
-            }["ProjectGallery.useCallback[move]"]);
+            }["ScreenshotCarousel.useCallback[move]"]);
         }
-    }["ProjectGallery.useCallback[move]"], [
+    }["ScreenshotCarousel.useCallback[move]"], [
         slides.length
     ]);
     const gallery = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
     const [visible, setVisible] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
     const [playing, setPlaying] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
-        "ProjectGallery.useEffect": ()=>{
+        "ScreenshotCarousel.useEffect": ()=>{
             const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
             const syncPreference = {
-                "ProjectGallery.useEffect.syncPreference": ()=>setPlaying(!preference.matches)
-            }["ProjectGallery.useEffect.syncPreference"];
+                "ScreenshotCarousel.useEffect.syncPreference": ()=>setPlaying(!preference.matches)
+            }["ScreenshotCarousel.useEffect.syncPreference"];
             syncPreference();
             preference.addEventListener('change', syncPreference);
             const observer = new IntersectionObserver({
-                "ProjectGallery.useEffect": ([entry])=>setVisible(entry.intersectionRatio >= 0.25)
-            }["ProjectGallery.useEffect"], {
+                "ScreenshotCarousel.useEffect": ([entry])=>setVisible(entry.intersectionRatio >= 0.25)
+            }["ScreenshotCarousel.useEffect"], {
                 threshold: 0.25
             });
             if (gallery.current) observer.observe(gallery.current);
             return ({
-                "ProjectGallery.useEffect": ()=>{
+                "ScreenshotCarousel.useEffect": ()=>{
                     preference.removeEventListener('change', syncPreference);
                     observer.disconnect();
                 }
-            })["ProjectGallery.useEffect"];
+            })["ScreenshotCarousel.useEffect"];
         }
-    }["ProjectGallery.useEffect"], []);
+    }["ScreenshotCarousel.useEffect"], []);
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
-        "ProjectGallery.useEffect": ()=>{
+        "ScreenshotCarousel.useEffect": ()=>{
             if (!playing || !visible) return;
             const timer = window.setInterval({
-                "ProjectGallery.useEffect.timer": ()=>{
+                "ScreenshotCarousel.useEffect.timer": ()=>{
                     if (!document.hidden) move(1);
                 }
-            }["ProjectGallery.useEffect.timer"], 5000);
+            }["ScreenshotCarousel.useEffect.timer"], 5000);
             return ({
-                "ProjectGallery.useEffect": ()=>window.clearInterval(timer)
-            })["ProjectGallery.useEffect"];
+                "ScreenshotCarousel.useEffect": ()=>window.clearInterval(timer)
+            })["ScreenshotCarousel.useEffect"];
         }
-    }["ProjectGallery.useEffect"], [
+    }["ScreenshotCarousel.useEffect"], [
         index,
         playing,
         visible,
@@ -668,8 +689,7 @@ function ProjectGallery({ group, fullWidth = false }) {
         "aria-roledescription": "carousel",
         "aria-label": {
             retail: 'Retail project screenshots',
-            rms: 'Restaurant project screenshots',
-            portfolio: 'Portfolio project screenshots'
+            rms: 'Restaurant project screenshots'
         }[group],
         tabIndex: 0,
         onKeyDown: (event)=>{
@@ -710,7 +730,7 @@ function ProjectGallery({ group, fullWidth = false }) {
                             sizes: sizes
                         }, void 0, false, {
                             fileName: "[project]/src/components/ProjectGallery.tsx",
-                            lineNumber: 145,
+                            lineNumber: 159,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
@@ -724,18 +744,18 @@ function ProjectGallery({ group, fullWidth = false }) {
                             height: 1020
                         }, void 0, false, {
                             fileName: "[project]/src/components/ProjectGallery.tsx",
-                            lineNumber: 154,
+                            lineNumber: 168,
                             columnNumber: 11
                         }, this)
                     ]
                 }, index, true, {
                     fileName: "[project]/src/components/ProjectGallery.tsx",
-                    lineNumber: 143,
+                    lineNumber: 157,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/ProjectGallery.tsx",
-                lineNumber: 125,
+                lineNumber: 139,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -753,14 +773,14 @@ function ProjectGallery({ group, fullWidth = false }) {
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/ProjectGallery.tsx",
-                                lineNumber: 168,
+                                lineNumber: 182,
                                 columnNumber: 11
                             }, this),
                             title
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/ProjectGallery.tsx",
-                        lineNumber: 167,
+                        lineNumber: 181,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -771,16 +791,16 @@ function ProjectGallery({ group, fullWidth = false }) {
                                 onClick: ()=>setPlaying((value)=>!value),
                                 children: playing ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$pause$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Pause$3e$__["Pause"], {}, void 0, false, {
                                     fileName: "[project]/src/components/ProjectGallery.tsx",
-                                    lineNumber: 179,
+                                    lineNumber: 193,
                                     columnNumber: 24
                                 }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$play$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Play$3e$__["Play"], {}, void 0, false, {
                                     fileName: "[project]/src/components/ProjectGallery.tsx",
-                                    lineNumber: 179,
+                                    lineNumber: 193,
                                     columnNumber: 36
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/components/ProjectGallery.tsx",
-                                lineNumber: 174,
+                                lineNumber: 188,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -789,12 +809,12 @@ function ProjectGallery({ group, fullWidth = false }) {
                                 onClick: ()=>move(-1),
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$chevron$2d$left$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ChevronLeft$3e$__["ChevronLeft"], {}, void 0, false, {
                                     fileName: "[project]/src/components/ProjectGallery.tsx",
-                                    lineNumber: 182,
+                                    lineNumber: 196,
                                     columnNumber: 13
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/components/ProjectGallery.tsx",
-                                lineNumber: 181,
+                                lineNumber: 195,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -803,37 +823,38 @@ function ProjectGallery({ group, fullWidth = false }) {
                                 onClick: ()=>move(1),
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$chevron$2d$right$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ChevronRight$3e$__["ChevronRight"], {}, void 0, false, {
                                     fileName: "[project]/src/components/ProjectGallery.tsx",
-                                    lineNumber: 185,
+                                    lineNumber: 199,
                                     columnNumber: 13
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/components/ProjectGallery.tsx",
-                                lineNumber: 184,
+                                lineNumber: 198,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/ProjectGallery.tsx",
-                        lineNumber: 173,
+                        lineNumber: 187,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/ProjectGallery.tsx",
-                lineNumber: 166,
+                lineNumber: 180,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/ProjectGallery.tsx",
-        lineNumber: 105,
+        lineNumber: 120,
         columnNumber: 5
     }, this);
 }
-_s(ProjectGallery, "RQLNhnP7OiJCkuz7+mSPtw2o2V0=");
-_c = ProjectGallery;
-var _c;
+_s(ScreenshotCarousel, "RQLNhnP7OiJCkuz7+mSPtw2o2V0=");
+_c1 = ScreenshotCarousel;
+var _c, _c1;
 __turbopack_context__.k.register(_c, "ProjectGallery");
+__turbopack_context__.k.register(_c1, "ScreenshotCarousel");
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
     __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
 }
@@ -1068,7 +1089,7 @@ __turbopack_context__.s([
     ()=>Wordmark
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$braces$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Braces$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/braces.mjs [app-client] (ecmascript) <export default as Braces>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/image-component.js [app-client] (ecmascript) <export Image as default>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/data.ts [app-client] (ecmascript)");
 ;
 ;
@@ -1127,16 +1148,12 @@ _c = TechMark;
 function Wordmark() {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
         children: [
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                className: "brand-icon",
-                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$braces$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Braces$3e$__["Braces"], {
-                    size: 20,
-                    "aria-hidden": "true"
-                }, void 0, false, {
-                    fileName: "[project]/src/components/TechMark.tsx",
-                    lineNumber: 49,
-                    columnNumber: 9
-                }, this)
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
+                className: "brand-avatar",
+                src: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["basePath"] + '/images/avatar.webp',
+                width: 36,
+                height: 36,
+                alt: ""
             }, void 0, false, {
                 fileName: "[project]/src/components/TechMark.tsx",
                 lineNumber: 48,
@@ -1150,13 +1167,13 @@ function Wordmark() {
                         children: ".dev"
                     }, void 0, false, {
                         fileName: "[project]/src/components/TechMark.tsx",
-                        lineNumber: 52,
+                        lineNumber: 50,
                         columnNumber: 17
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/TechMark.tsx",
-                lineNumber: 51,
+                lineNumber: 49,
                 columnNumber: 7
             }, this)
         ]

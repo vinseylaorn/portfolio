@@ -39,7 +39,7 @@ h3 { font-size: 22px; letter-spacing: -.035em; font-weight: 590; line-height: 1.
 .bar, .brand, .header-actions, .site-header nav, .hero-actions, .button, .social-links, .social-links a, .core-stack, .core-tech, .identity, .identity span, .blueprint figcaption, .project-meta, .project-bottom, .project-bottom a, .text-link, .email, .back-top, .footer-row { display: flex; align-items: center; }
 .bar { height: 72px; gap: 18px; justify-content: space-between; }
 .brand { gap: 9px; width: fit-content; font-size: 21px; font-weight: 640; letter-spacing: -.06em; }
-.brand-icon { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 8px; color: var(--accent); background: var(--tint); border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--line)); }
+.brand-avatar { width: 36px; height: 36px; flex: none; border: 1px solid var(--line); border-radius: 50%; object-fit: cover; }
 .brand-domain { color: var(--muted); font-weight: 450; }
 .site-header nav { gap: clamp(12px, 1.8vw, 29px); height: 100%; }
 .site-header nav a { position: relative; display: grid; place-items: center; min-height: 44px; color: var(--muted); font-size: 14px; }
@@ -240,7 +240,7 @@ footer { border-top: 1px solid var(--line); background: var(--soft); }
   .core-stack { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .bar { height: 60px; gap: 4px; }
   .brand { font-size: 18px; gap: 6px; }
-  .brand-icon { width: 28px; height: 28px; }
+  .brand-avatar { width: 32px; height: 32px; }
   .header-cv { width: 44px; padding: 0; }
   .header-cv span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .hero h1 { font-size: clamp(37px, 8.6vw, 46px); }

@@ -36,11 +36,6 @@ const rms = [
   ['Collect payment', 'Order summary and payment methods'],
 ]
 
-const portfolio = [
-  ['Original portfolio', 'The original home page with an introduction and portrait of Orn Vinseyla'],
-  ['Redesign preview', 'Local preview of the redesigned home page with a layered architecture diagram'],
-]
-
 export default function ProjectGallery({
   group,
   fullWidth = false,
@@ -48,18 +43,38 @@ export default function ProjectGallery({
   group: Project['group']
   fullWidth?: boolean
 }) {
-  const slides = { retail, rms, portfolio }[group]
-  const source = (i: number) => basePath + '/images/' + group + '/' + group + (i + 1) + '.webp'
-  const coverSources =
-    basePath +
-    '/images/' +
-    group +
-    '/cover-720.webp 720w, ' +
-    source(0) +
-    (group === 'portfolio' ? ' 1440w' : ' 1800w')
   const sizes = fullWidth
     ? '(max-width: 1100px) 90vw, 1020px'
     : '(max-width: 760px) 90vw, (max-width: 1380px) 44vw, 610px'
+  if (group === 'portfolio') {
+    const dir = basePath + '/images/portfolio/'
+    return (
+      <div className="retail-gallery">
+        <img
+          src={dir + 'portfolio1.webp'}
+          srcSet={dir + 'cover-720.webp 720w, ' + dir + 'portfolio1.webp 1440w'}
+          sizes={sizes}
+          alt="Orn Vinseyla’s portfolio homepage with a three-layer system architecture diagram"
+          width={1440}
+          height={810}
+          loading={fullWidth ? 'eager' : 'lazy'}
+        />
+      </div>
+    )
+  }
+  return <ScreenshotCarousel group={group} sizes={sizes} fullWidth={fullWidth} />
+}
+
+function ScreenshotCarousel({
+  group, sizes, fullWidth,
+}: {
+  group: 'retail' | 'rms'
+  sizes: string
+  fullWidth: boolean
+}) {
+  const slides = group === 'retail' ? retail : rms
+  const source = (i: number) => basePath + '/images/' + group + '/' + group + (i + 1) + '.webp'
+  const coverSources = basePath + '/images/' + group + '/cover-720.webp 720w, ' + source(0) + ' 1800w'
   const [frame, setFrame] = useState({ index: 0, previous: -1, direction: 1 })
   const { index, previous, direction } = frame
   const move = useCallback(
@@ -111,7 +126,6 @@ export default function ProjectGallery({
         {
           retail: 'Retail project screenshots',
           rms: 'Restaurant project screenshots',
-          portfolio: 'Portfolio project screenshots',
         }[group]
       }
       tabIndex={0}

@@ -1,4 +1,4 @@
-import { Braces } from 'lucide-react'
+import Image from 'next/image'
 import { basePath } from '../data'
 
 const marks: Record<string, string> = {
@@ -45,9 +45,7 @@ export function TechMark({ name }: { name: string }) {
 export function Wordmark() {
   return (
     <>
-      <span className="brand-icon">
-        <Braces size={20} aria-hidden="true" />
-      </span>
+      <Image className="brand-avatar" src={basePath + '/images/avatar.webp'} width={36} height={36} alt="" />
       <span>
         vinseyla<span className="brand-domain">.dev</span>
       </span>
