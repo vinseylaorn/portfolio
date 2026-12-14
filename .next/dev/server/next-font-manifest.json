@@ -1,6 +1,13 @@
 {
-  "app": {},
-  "appUsingSizeAdjust": false,
+  "app": {
+    "[project]/src/app/page": [
+      "static/media/geist_latin-s.p.3rd3ws2mg35i0.woff2"
+    ],
+    "[project]/src/app/projects/[slug]/page": [
+      "static/media/geist_latin-s.p.3rd3ws2mg35i0.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
   "pages": {},
   "pagesUsingSizeAdjust": false
 }

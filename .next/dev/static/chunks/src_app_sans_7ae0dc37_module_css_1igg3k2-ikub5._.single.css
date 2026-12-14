@@ -1,0 +1,26 @@
+/* [project]/src/app/sans_7ae0dc37.module.css [app-client] (css) */
+@font-face {
+  font-family: sans;
+  src: url("../media/geist_latin-s.p.3rd3ws2mg35i0.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 100 900;
+}
+
+@font-face {
+  font-family: sans Fallback;
+  src: local(Arial);
+  ascent-override: 94.47%;
+  descent-override: 27.73%;
+  line-gap-override: 0.0%;
+  size-adjust: 106.39%;
+}
+
+.sans_7ae0dc37-module__z3vg2q__className {
+  font-family: sans, sans Fallback;
+}
+
+.sans_7ae0dc37-module__z3vg2q__variable {
+  --font-sans: "sans", "sans Fallback";
+}
+
+/*# sourceMappingURL=src_app_sans_7ae0dc37_module_css_1igg3k2-ikub5._.single.css.map*/

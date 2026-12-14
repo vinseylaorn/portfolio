@@ -1,0 +1,1451 @@
+(globalThis["TURBOPACK"] || (globalThis["TURBOPACK"] = [])).push([typeof document === "object" ? document.currentScript : undefined,
+"[project]/src/components/Controls.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "ContactForm",
+    ()=>ContactForm,
+    "Nav",
+    ()=>Nav
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$at$2d$sign$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__AtSign$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/at-sign.mjs [app-client] (ecmascript) <export default as AtSign>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$download$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Download$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/download.mjs [app-client] (ecmascript) <export default as Download>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$menu$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Menu$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/menu.mjs [app-client] (ecmascript) <export default as Menu>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$moon$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Moon$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/moon.mjs [app-client] (ecmascript) <export default as Moon>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$send$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Send$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/send.mjs [app-client] (ecmascript) <export default as Send>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$sun$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Sun$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/sun.mjs [app-client] (ecmascript) <export default as Sun>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$user$2d$round$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__UserRound$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/user-round.mjs [app-client] (ecmascript) <export default as UserRound>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$x$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__X$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/x.mjs [app-client] (ecmascript) <export default as X>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/data.ts [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$TechMark$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/TechMark.tsx [app-client] (ecmascript)");
+;
+var _s = __turbopack_context__.k.signature(), _s1 = __turbopack_context__.k.signature();
+'use client';
+;
+;
+;
+;
+const links = [
+    [
+        'home',
+        'Home'
+    ],
+    [
+        'projects',
+        'Projects'
+    ],
+    [
+        'about',
+        'About'
+    ],
+    [
+        'skills',
+        'Tech Stack'
+    ],
+    [
+        'experience',
+        'Experience'
+    ],
+    [
+        'contact',
+        'Contact'
+    ]
+];
+function Nav({ caseStudy = false }) {
+    _s();
+    const [open, setOpen] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
+    const [active, setActive] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(caseStudy ? 'projects' : 'home');
+    const toggle = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
+    const header = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
+    const prefix = caseStudy ? __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["basePath"] + '/' : '';
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
+        "Nav.useEffect": ()=>{
+            if (caseStudy) return;
+            const update = {
+                "Nav.useEffect.update": ()=>{
+                    const current = links.filter({
+                        "Nav.useEffect.update.current": ([id])=>(document.getElementById(id)?.getBoundingClientRect().top ?? Infinity) <= 150
+                    }["Nav.useEffect.update.current"]);
+                    setActive(current.at(-1)?.[0] || 'home');
+                }
+            }["Nav.useEffect.update"];
+            update();
+            window.addEventListener('scroll', update, {
+                passive: true
+            });
+            return ({
+                "Nav.useEffect": ()=>window.removeEventListener('scroll', update)
+            })["Nav.useEffect"];
+        }
+    }["Nav.useEffect"], [
+        caseStudy
+    ]);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
+        "Nav.useEffect": ()=>{
+            if (!open) return;
+            const escape = {
+                "Nav.useEffect.escape": (event)=>{
+                    if (event.key === 'Escape') {
+                        setOpen(false);
+                        toggle.current?.focus();
+                    }
+                }
+            }["Nav.useEffect.escape"];
+            const closeOutside = {
+                "Nav.useEffect.closeOutside": (event)=>{
+                    if (!header.current?.contains(event.target)) setOpen(false);
+                }
+            }["Nav.useEffect.closeOutside"];
+            document.addEventListener('keydown', escape);
+            document.addEventListener('pointerdown', closeOutside);
+            document.addEventListener('focusin', closeOutside);
+            return ({
+                "Nav.useEffect": ()=>{
+                    document.removeEventListener('keydown', escape);
+                    document.removeEventListener('pointerdown', closeOutside);
+                    document.removeEventListener('focusin', closeOutside);
+                }
+            })["Nav.useEffect"];
+        }
+    }["Nav.useEffect"], [
+        open
+    ]);
+    function changeTheme() {
+        const root = document.documentElement;
+        const current = root.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        const theme = current === 'dark' ? 'light' : 'dark';
+        root.dataset.theme = theme;
+        try {
+            localStorage.setItem('portfolio-theme', theme);
+        } catch  {
+        /* The current page still uses the selected theme. */ }
+    }
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("header", {
+        className: "site-header",
+        ref: header,
+        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            className: "wrap bar",
+            children: [
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                    href: prefix + '#home',
+                    className: "brand",
+                    onClick: ()=>setOpen(false),
+                    "aria-label": "Vinseyla.dev home",
+                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$TechMark$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Wordmark"], {}, void 0, false, {
+                        fileName: "[project]/src/components/Controls.tsx",
+                        lineNumber: 80,
+                        columnNumber: 11
+                    }, this)
+                }, void 0, false, {
+                    fileName: "[project]/src/components/Controls.tsx",
+                    lineNumber: 74,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
+                    id: "main-navigation",
+                    "aria-label": "Main navigation",
+                    className: open ? 'open' : '',
+                    children: links.map(([id, label])=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                            "aria-current": active === id ? 'location' : undefined,
+                            href: prefix + '#' + id,
+                            onClick: ()=>setOpen(false),
+                            children: label
+                        }, id, false, {
+                            fileName: "[project]/src/components/Controls.tsx",
+                            lineNumber: 84,
+                            columnNumber: 13
+                        }, this))
+                }, void 0, false, {
+                    fileName: "[project]/src/components/Controls.tsx",
+                    lineNumber: 82,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    className: "header-actions",
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                            className: "icon-button theme",
+                            "aria-label": "Switch color theme",
+                            onClick: changeTheme,
+                            children: [
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$sun$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Sun$3e$__["Sun"], {
+                                    className: "sun"
+                                }, void 0, false, {
+                                    fileName: "[project]/src/components/Controls.tsx",
+                                    lineNumber: 96,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$moon$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Moon$3e$__["Moon"], {
+                                    className: "moon"
+                                }, void 0, false, {
+                                    fileName: "[project]/src/components/Controls.tsx",
+                                    lineNumber: 97,
+                                    columnNumber: 13
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/src/components/Controls.tsx",
+                            lineNumber: 95,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                            className: "button secondary header-cv",
+                            href: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["cv"],
+                            download: true,
+                            children: [
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$download$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Download$3e$__["Download"], {}, void 0, false, {
+                                    fileName: "[project]/src/components/Controls.tsx",
+                                    lineNumber: 100,
+                                    columnNumber: 13
+                                }, this),
+                                " ",
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                    children: "Download CV"
+                                }, void 0, false, {
+                                    fileName: "[project]/src/components/Controls.tsx",
+                                    lineNumber: 100,
+                                    columnNumber: 26
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/src/components/Controls.tsx",
+                            lineNumber: 99,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                            className: "icon-button menu",
+                            ref: toggle,
+                            "aria-controls": "main-navigation",
+                            "aria-expanded": open,
+                            "aria-label": open ? 'Close navigation' : 'Open navigation',
+                            onClick: ()=>setOpen(!open),
+                            children: open ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$x$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__X$3e$__["X"], {}, void 0, false, {
+                                fileName: "[project]/src/components/Controls.tsx",
+                                lineNumber: 110,
+                                columnNumber: 21
+                            }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$menu$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Menu$3e$__["Menu"], {}, void 0, false, {
+                                fileName: "[project]/src/components/Controls.tsx",
+                                lineNumber: 110,
+                                columnNumber: 29
+                            }, this)
+                        }, void 0, false, {
+                            fileName: "[project]/src/components/Controls.tsx",
+                            lineNumber: 102,
+                            columnNumber: 11
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/src/components/Controls.tsx",
+                    lineNumber: 94,
+                    columnNumber: 9
+                }, this)
+            ]
+        }, void 0, true, {
+            fileName: "[project]/src/components/Controls.tsx",
+            lineNumber: 73,
+            columnNumber: 7
+        }, this)
+    }, void 0, false, {
+        fileName: "[project]/src/components/Controls.tsx",
+        lineNumber: 72,
+        columnNumber: 5
+    }, this);
+}
+_s(Nav, "EzW3YhoBM53hyMFLkuY1h1MfeWc=");
+_c = Nav;
+function ContactForm() {
+    _s1();
+    const [draft, setDraft] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])('');
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
+        className: "contact-form",
+        onChange: ()=>setDraft(''),
+        onSubmit: (e)=>{
+            e.preventDefault();
+            const d = new FormData(e.currentTarget);
+            const href = 'mailto:' + __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["email"] + '?subject=' + encodeURIComponent(String(d.get('Subject'))) + '&body=' + encodeURIComponent(d.get('Message') + '\n\n' + d.get('Name') + '\n' + d.get('Email'));
+            setDraft(href);
+            window.location.href = href;
+        },
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "contact-pair",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                        children: [
+                            "Your name",
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "contact-control",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$user$2d$round$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__UserRound$3e$__["UserRound"], {
+                                        "aria-hidden": "true"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/Controls.tsx",
+                                        lineNumber: 142,
+                                        columnNumber: 13
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                                        name: "Name",
+                                        autoComplete: "name",
+                                        required: true,
+                                        placeholder: "Full name"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/Controls.tsx",
+                                        lineNumber: 143,
+                                        columnNumber: 13
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/src/components/Controls.tsx",
+                                lineNumber: 141,
+                                columnNumber: 11
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/src/components/Controls.tsx",
+                        lineNumber: 139,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                        children: [
+                            "Email address",
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "contact-control",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$at$2d$sign$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__AtSign$3e$__["AtSign"], {
+                                        "aria-hidden": "true"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/Controls.tsx",
+                                        lineNumber: 149,
+                                        columnNumber: 13
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                                        name: "Email",
+                                        type: "email",
+                                        autoComplete: "email",
+                                        required: true,
+                                        placeholder: "you@company.com"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/Controls.tsx",
+                                        lineNumber: 150,
+                                        columnNumber: 13
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/src/components/Controls.tsx",
+                                lineNumber: 148,
+                                columnNumber: 11
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/src/components/Controls.tsx",
+                        lineNumber: 146,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/src/components/Controls.tsx",
+                lineNumber: 138,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                children: [
+                    "Subject",
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                        name: "Subject",
+                        required: true,
+                        placeholder: "What’s your message about?"
+                    }, void 0, false, {
+                        fileName: "[project]/src/components/Controls.tsx",
+                        lineNumber: 156,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/src/components/Controls.tsx",
+                lineNumber: 154,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                children: [
+                    "Message",
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
+                        name: "Message",
+                        required: true,
+                        rows: 5,
+                        placeholder: "Tell me about your project or opportunity…"
+                    }, void 0, false, {
+                        fileName: "[project]/src/components/Controls.tsx",
+                        lineNumber: 160,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/src/components/Controls.tsx",
+                lineNumber: 158,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                className: "button primary",
+                type: "submit",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$send$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Send$3e$__["Send"], {
+                        size: 17,
+                        "aria-hidden": "true"
+                    }, void 0, false, {
+                        fileName: "[project]/src/components/Controls.tsx",
+                        lineNumber: 163,
+                        columnNumber: 9
+                    }, this),
+                    "Open email draft"
+                ]
+            }, void 0, true, {
+                fileName: "[project]/src/components/Controls.tsx",
+                lineNumber: 162,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                role: "status",
+                children: draft ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
+                    children: [
+                        "Draft prepared. Send it from your email app. ",
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                            href: draft,
+                            children: "Reopen draft"
+                        }, void 0, false, {
+                            fileName: "[project]/src/components/Controls.tsx",
+                            lineNumber: 169,
+                            columnNumber: 58
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/src/components/Controls.tsx",
+                    lineNumber: 168,
+                    columnNumber: 11
+                }, this) : 'Review and send your message in your email app.'
+            }, void 0, false, {
+                fileName: "[project]/src/components/Controls.tsx",
+                lineNumber: 166,
+                columnNumber: 7
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "[project]/src/components/Controls.tsx",
+        lineNumber: 121,
+        columnNumber: 5
+    }, this);
+}
+_s1(ContactForm, "47iAfciM0B18U/7Hf24u+IqJxRw=");
+_c1 = ContactForm;
+var _c, _c1;
+__turbopack_context__.k.register(_c, "Nav");
+__turbopack_context__.k.register(_c1, "ContactForm");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/src/components/ProjectGallery.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "default",
+    ()=>ProjectGallery
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/data.ts [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$chevron$2d$left$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ChevronLeft$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/chevron-left.mjs [app-client] (ecmascript) <export default as ChevronLeft>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$chevron$2d$right$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ChevronRight$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/chevron-right.mjs [app-client] (ecmascript) <export default as ChevronRight>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$pause$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Pause$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/pause.mjs [app-client] (ecmascript) <export default as Pause>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$play$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Play$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/play.mjs [app-client] (ecmascript) <export default as Play>");
+;
+var _s = __turbopack_context__.k.signature();
+'use client';
+;
+;
+;
+const retail = [
+    [
+        'Sales dashboard',
+        'Sales trends, order totals, and top-selling products on the retail dashboard'
+    ],
+    [
+        'Sign in',
+        'Retail Management sign-in screen with a point-of-sale illustration'
+    ],
+    [
+        'Account profile',
+        'Profile dialog with personal information and account security tabs'
+    ],
+    [
+        'Notifications',
+        'Dashboard notifications for stock requests and transfers'
+    ],
+    [
+        'Quick navigation',
+        'Search menu with shortcuts to branches, products, discounts, and orders'
+    ],
+    [
+        'Branches',
+        'Branch directory with manager, sales, and operating status columns'
+    ],
+    [
+        'Product catalog',
+        'Product cards showing snack and drink photos, prices, and stock levels'
+    ],
+    [
+        'Discounts',
+        'Discount rules with their values, validity dates, and status'
+    ],
+    [
+        'Orders',
+        'Retail orders listed by branch, customer, cashier, and status'
+    ],
+    [
+        'Payments',
+        'Payment records showing branch, payment method, amount, and status'
+    ],
+    [
+        'Reports',
+        'Revenue, expenses, and net profit alongside sales and product charts'
+    ],
+    [
+        'Stock overview',
+        'Product inventory with stock levels and reorder actions'
+    ],
+    [
+        'FIFO stock batches',
+        'Stock batches for a selected product, grouped by location and receipt date'
+    ],
+    [
+        'Manual income',
+        'Income entries with source, category, date, and amount'
+    ],
+    [
+        'POS sales income',
+        'Point-of-sale receipts with payment methods and totals'
+    ],
+    [
+        'User activity',
+        'Branch visits, completed sales, and drawer reviews for the selected user'
+    ],
+    [
+        'Company settings',
+        'Company branding, workspace preferences, and alert settings'
+    ],
+    [
+        'POS and stock settings',
+        'Currency, payment, tax, receipt, and inventory settings'
+    ]
+];
+const rms = [
+    [
+        'System selection',
+        'Admin and point-of-sale system choices'
+    ],
+    [
+        'Restaurant dashboard',
+        'Revenue, orders and table status'
+    ],
+    [
+        'Menu management',
+        'Menu items, categories and prices'
+    ],
+    [
+        'Table management',
+        'Table availability and floor layout'
+    ],
+    [
+        'Stock management',
+        'Inventory quantities and stock levels'
+    ],
+    [
+        'Reports and analytics',
+        'Revenue, order volume and expenses'
+    ],
+    [
+        'POS table selection',
+        'Restaurant tables grouped by floor'
+    ],
+    [
+        'Order entry',
+        'Menu selection and items on the current order'
+    ],
+    [
+        'Collect payment',
+        'Order summary and payment methods'
+    ]
+];
+const portfolio = [
+    [
+        'Original portfolio',
+        'The original home page with an introduction and portrait of Orn Vinseyla'
+    ],
+    [
+        'Redesign preview',
+        'Local preview of the redesigned home page with a layered architecture diagram'
+    ]
+];
+function ProjectGallery({ group, fullWidth = false }) {
+    _s();
+    const slides = {
+        retail,
+        rms,
+        portfolio
+    }[group];
+    const source = (i)=>__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["basePath"] + '/images/' + group + '/' + group + (i + 1) + '.webp';
+    const coverSources = __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["basePath"] + '/images/' + group + '/cover-720.webp 720w, ' + source(0) + (group === 'portfolio' ? ' 1440w' : ' 1800w');
+    const sizes = fullWidth ? '(max-width: 1100px) 90vw, 1020px' : '(max-width: 760px) 90vw, (max-width: 1380px) 44vw, 610px';
+    const [frame, setFrame] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])({
+        index: 0,
+        previous: -1,
+        direction: 1
+    });
+    const { index, previous, direction } = frame;
+    const move = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useCallback"])({
+        "ProjectGallery.useCallback[move]": (offset)=>{
+            setFrame({
+                "ProjectGallery.useCallback[move]": (current)=>({
+                        previous: current.index,
+                        index: (current.index + offset + slides.length) % slides.length,
+                        direction: offset
+                    })
+            }["ProjectGallery.useCallback[move]"]);
+        }
+    }["ProjectGallery.useCallback[move]"], [
+        slides.length
+    ]);
+    const gallery = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
+    const [visible, setVisible] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
+    const [playing, setPlaying] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
+        "ProjectGallery.useEffect": ()=>{
+            const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
+            const syncPreference = {
+                "ProjectGallery.useEffect.syncPreference": ()=>setPlaying(!preference.matches)
+            }["ProjectGallery.useEffect.syncPreference"];
+            syncPreference();
+            preference.addEventListener('change', syncPreference);
+            const observer = new IntersectionObserver({
+                "ProjectGallery.useEffect": ([entry])=>setVisible(entry.intersectionRatio >= 0.25)
+            }["ProjectGallery.useEffect"], {
+                threshold: 0.25
+            });
+            if (gallery.current) observer.observe(gallery.current);
+            return ({
+                "ProjectGallery.useEffect": ()=>{
+                    preference.removeEventListener('change', syncPreference);
+                    observer.disconnect();
+                }
+            })["ProjectGallery.useEffect"];
+        }
+    }["ProjectGallery.useEffect"], []);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
+        "ProjectGallery.useEffect": ()=>{
+            if (!playing || !visible) return;
+            const timer = window.setInterval({
+                "ProjectGallery.useEffect.timer": ()=>{
+                    if (!document.hidden) move(1);
+                }
+            }["ProjectGallery.useEffect.timer"], 5000);
+            return ({
+                "ProjectGallery.useEffect": ()=>window.clearInterval(timer)
+            })["ProjectGallery.useEffect"];
+        }
+    }["ProjectGallery.useEffect"], [
+        index,
+        playing,
+        visible,
+        move
+    ]);
+    const touch = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
+    const [title, description] = slides[index];
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
+        ref: gallery,
+        className: "retail-gallery",
+        role: "region",
+        "aria-roledescription": "carousel",
+        "aria-label": {
+            retail: 'Retail project screenshots',
+            rms: 'Restaurant project screenshots',
+            portfolio: 'Portfolio project screenshots'
+        }[group],
+        tabIndex: 0,
+        onKeyDown: (event)=>{
+            if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+                event.preventDefault();
+                move(event.key === 'ArrowLeft' ? -1 : 1);
+            }
+        },
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("figure", {
+                "data-direction": direction > 0 ? 'left' : 'right',
+                onTouchStart: (event)=>{
+                    const point = event.touches[0];
+                    touch.current = {
+                        x: point.clientX,
+                        y: point.clientY
+                    };
+                },
+                onTouchCancel: ()=>{
+                    touch.current = null;
+                },
+                onTouchEnd: (event)=>{
+                    const start = touch.current;
+                    touch.current = null;
+                    if (!start) return;
+                    const point = event.changedTouches[0], dx = point.clientX - start.x;
+                    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(point.clientY - start.y)) move(dx < 0 ? 1 : -1);
+                },
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    className: previous >= 0 ? 'slide-pair moving' : 'slide-pair',
+                    children: [
+                        previous >= 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                            className: "slide-outgoing",
+                            "aria-hidden": "true",
+                            alt: "",
+                            src: source(previous),
+                            srcSet: previous === 0 ? coverSources : undefined,
+                            sizes: sizes
+                        }, void 0, false, {
+                            fileName: "[project]/src/components/ProjectGallery.tsx",
+                            lineNumber: 145,
+                            columnNumber: 13
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                            className: "slide-current",
+                            loading: previous < 0 && !fullWidth ? 'lazy' : 'eager',
+                            src: source(index),
+                            srcSet: index === 0 ? coverSources : undefined,
+                            sizes: sizes,
+                            alt: description,
+                            width: 1800,
+                            height: 1020
+                        }, void 0, false, {
+                            fileName: "[project]/src/components/ProjectGallery.tsx",
+                            lineNumber: 154,
+                            columnNumber: 11
+                        }, this)
+                    ]
+                }, index, true, {
+                    fileName: "[project]/src/components/ProjectGallery.tsx",
+                    lineNumber: 143,
+                    columnNumber: 9
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/src/components/ProjectGallery.tsx",
+                lineNumber: 125,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "gallery-bar",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        "aria-live": playing ? 'off' : 'polite',
+                        "aria-atomic": "true",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("small", {
+                                children: [
+                                    index + 1,
+                                    " / ",
+                                    slides.length
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/src/components/ProjectGallery.tsx",
+                                lineNumber: 168,
+                                columnNumber: 11
+                            }, this),
+                            title
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/src/components/ProjectGallery.tsx",
+                        lineNumber: 167,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                type: "button",
+                                "aria-label": playing ? 'Pause slideshow' : 'Play slideshow',
+                                onClick: ()=>setPlaying((value)=>!value),
+                                children: playing ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$pause$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Pause$3e$__["Pause"], {}, void 0, false, {
+                                    fileName: "[project]/src/components/ProjectGallery.tsx",
+                                    lineNumber: 179,
+                                    columnNumber: 24
+                                }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$play$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Play$3e$__["Play"], {}, void 0, false, {
+                                    fileName: "[project]/src/components/ProjectGallery.tsx",
+                                    lineNumber: 179,
+                                    columnNumber: 36
+                                }, this)
+                            }, void 0, false, {
+                                fileName: "[project]/src/components/ProjectGallery.tsx",
+                                lineNumber: 174,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                type: "button",
+                                "aria-label": "Previous screenshot",
+                                onClick: ()=>move(-1),
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$chevron$2d$left$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ChevronLeft$3e$__["ChevronLeft"], {}, void 0, false, {
+                                    fileName: "[project]/src/components/ProjectGallery.tsx",
+                                    lineNumber: 182,
+                                    columnNumber: 13
+                                }, this)
+                            }, void 0, false, {
+                                fileName: "[project]/src/components/ProjectGallery.tsx",
+                                lineNumber: 181,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                type: "button",
+                                "aria-label": "Next screenshot",
+                                onClick: ()=>move(1),
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$chevron$2d$right$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ChevronRight$3e$__["ChevronRight"], {}, void 0, false, {
+                                    fileName: "[project]/src/components/ProjectGallery.tsx",
+                                    lineNumber: 185,
+                                    columnNumber: 13
+                                }, this)
+                            }, void 0, false, {
+                                fileName: "[project]/src/components/ProjectGallery.tsx",
+                                lineNumber: 184,
+                                columnNumber: 11
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/src/components/ProjectGallery.tsx",
+                        lineNumber: 173,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/src/components/ProjectGallery.tsx",
+                lineNumber: 166,
+                columnNumber: 7
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "[project]/src/components/ProjectGallery.tsx",
+        lineNumber: 105,
+        columnNumber: 5
+    }, this);
+}
+_s(ProjectGallery, "RQLNhnP7OiJCkuz7+mSPtw2o2V0=");
+_c = ProjectGallery;
+var _c;
+__turbopack_context__.k.register(_c, "ProjectGallery");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/src/components/Projects.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "default",
+    ()=>Projects
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$up$2d$right$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowUpRight$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/arrow-up-right.mjs [app-client] (ecmascript) <export default as ArrowUpRight>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ProjectGallery$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/ProjectGallery.tsx [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/data.ts [app-client] (ecmascript)");
+;
+var _s = __turbopack_context__.k.signature();
+'use client';
+;
+;
+;
+;
+function Projects() {
+    _s();
+    const [filter, setFilter] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])('All');
+    const matching = __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["projects"].filter((project)=>filter === 'All' || project.categories.includes(filter));
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "filters",
+                role: "group",
+                "aria-label": "Filter featured projects",
+                children: [
+                    'All',
+                    'Full-Stack',
+                    'Frontend',
+                    'Backend',
+                    'Integration',
+                    'Deployment'
+                ].map((category)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                        "aria-pressed": filter === category,
+                        onClick: ()=>setFilter(category),
+                        children: category
+                    }, category, false, {
+                        fileName: "[project]/src/components/Projects.tsx",
+                        lineNumber: 16,
+                        columnNumber: 11
+                    }, this))
+            }, void 0, false, {
+                fileName: "[project]/src/components/Projects.tsx",
+                lineNumber: 14,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                className: "sr-only",
+                role: "status",
+                children: [
+                    matching.length,
+                    " projects shown"
+                ]
+            }, void 0, true, {
+                fileName: "[project]/src/components/Projects.tsx",
+                lineNumber: 21,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "project-grid",
+                children: matching.map((project)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("article", {
+                        className: 'project-card' + (project.group === 'portfolio' ? ' portfolio-card' : ''),
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ProjectGallery$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                                group: project.group
+                            }, void 0, false, {
+                                fileName: "[project]/src/components/Projects.tsx",
+                                lineNumber: 30,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "project-copy",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "project-meta",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                children: project.category
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/Projects.tsx",
+                                                lineNumber: 33,
+                                                columnNumber: 17
+                                            }, this),
+                                            project.status && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                className: "status",
+                                                children: project.status
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/Projects.tsx",
+                                                lineNumber: 34,
+                                                columnNumber: 36
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/src/components/Projects.tsx",
+                                        lineNumber: 32,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                                        children: project.name
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/Projects.tsx",
+                                        lineNumber: 36,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                        children: project.summary
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/Projects.tsx",
+                                        lineNumber: 37,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "tags",
+                                        children: project.tech.map((tool)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                children: tool
+                                            }, tool, false, {
+                                                fileName: "[project]/src/components/Projects.tsx",
+                                                lineNumber: 40,
+                                                columnNumber: 19
+                                            }, this))
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/Projects.tsx",
+                                        lineNumber: 38,
+                                        columnNumber: 15
+                                    }, this),
+                                    project.repo && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "project-links",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                href: project.repo,
+                                                children: "GitHub repository"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/Projects.tsx",
+                                                lineNumber: 45,
+                                                columnNumber: 19
+                                            }, this),
+                                            project.demo && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                href: project.demo,
+                                                children: "Live site"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/Projects.tsx",
+                                                lineNumber: 46,
+                                                columnNumber: 36
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/src/components/Projects.tsx",
+                                        lineNumber: 44,
+                                        columnNumber: 17
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "project-bottom",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                children: project.role
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/Projects.tsx",
+                                                lineNumber: 50,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                                href: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["basePath"] + '/projects/' + project.slug + '/',
+                                                "aria-label": 'View case study for ' + project.name,
+                                                children: [
+                                                    "View case study ",
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$up$2d$right$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowUpRight$3e$__["ArrowUpRight"], {
+                                                        size: 16
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/components/Projects.tsx",
+                                                        lineNumber: 55,
+                                                        columnNumber: 35
+                                                    }, this)
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/src/components/Projects.tsx",
+                                                lineNumber: 51,
+                                                columnNumber: 17
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/src/components/Projects.tsx",
+                                        lineNumber: 49,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/src/components/Projects.tsx",
+                                lineNumber: 31,
+                                columnNumber: 13
+                            }, this)
+                        ]
+                    }, project.slug, true, {
+                        fileName: "[project]/src/components/Projects.tsx",
+                        lineNumber: 26,
+                        columnNumber: 11
+                    }, this))
+            }, void 0, false, {
+                fileName: "[project]/src/components/Projects.tsx",
+                lineNumber: 24,
+                columnNumber: 7
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "[project]/src/components/Projects.tsx",
+        lineNumber: 13,
+        columnNumber: 5
+    }, this);
+}
+_s(Projects, "0moJxxOgRMEoT9kgLUwB+XpLGiM=");
+_c = Projects;
+var _c;
+__turbopack_context__.k.register(_c, "Projects");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/src/components/TechMark.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "TechMark",
+    ()=>TechMark,
+    "Wordmark",
+    ()=>Wordmark
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$braces$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Braces$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/braces.mjs [app-client] (ecmascript) <export default as Braces>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/data.ts [app-client] (ecmascript)");
+;
+;
+;
+const marks = {
+    HTML5: 'html5',
+    CSS: 'css',
+    JavaScript: 'javascript',
+    TypeScript: 'typescript',
+    'Vue.js': 'vuedotjs',
+    'Nuxt.js': 'nuxt',
+    React: 'react',
+    'Next.js': 'nextdotjs',
+    'Tailwind CSS': 'tailwindcss',
+    PHP: 'php',
+    Laravel: 'laravel',
+    Java: 'openjdk',
+    'Spring Boot': 'springboot',
+    MySQL: 'mysql',
+    PostgreSQL: 'postgresql',
+    Git: 'git',
+    GitHub: 'github',
+    Docker: 'docker',
+    Vercel: 'vercel',
+    Hostinger: 'hostinger',
+    'GitHub Pages': 'github',
+    Claude: 'claude',
+    Gemini: 'googlegemini',
+    DeepSeek: 'deepseek',
+    v0: 'v0',
+    'draw.io': 'diagramsdotnet',
+    Postman: 'postman',
+    Figma: 'figma'
+};
+function TechMark({ name }) {
+    const mark = marks[name];
+    if (!mark) return null;
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
+        "aria-hidden": "true",
+        viewBox: "0 0 24 24",
+        className: "tech-mark",
+        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("use", {
+            href: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["basePath"] + '/images/technology.svg#' + mark
+        }, void 0, false, {
+            fileName: "[project]/src/components/TechMark.tsx",
+            lineNumber: 40,
+            columnNumber: 7
+        }, this)
+    }, void 0, false, {
+        fileName: "[project]/src/components/TechMark.tsx",
+        lineNumber: 39,
+        columnNumber: 5
+    }, this);
+}
+_c = TechMark;
+function Wordmark() {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                className: "brand-icon",
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$braces$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Braces$3e$__["Braces"], {
+                    size: 20,
+                    "aria-hidden": "true"
+                }, void 0, false, {
+                    fileName: "[project]/src/components/TechMark.tsx",
+                    lineNumber: 49,
+                    columnNumber: 9
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/src/components/TechMark.tsx",
+                lineNumber: 48,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                children: [
+                    "vinseyla",
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        className: "brand-domain",
+                        children: ".dev"
+                    }, void 0, false, {
+                        fileName: "[project]/src/components/TechMark.tsx",
+                        lineNumber: 52,
+                        columnNumber: 17
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/src/components/TechMark.tsx",
+                lineNumber: 51,
+                columnNumber: 7
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "[project]/src/components/TechMark.tsx",
+        lineNumber: 47,
+        columnNumber: 5
+    }, this);
+}
+_c1 = Wordmark;
+var _c, _c1;
+__turbopack_context__.k.register(_c, "TechMark");
+__turbopack_context__.k.register(_c1, "Wordmark");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/src/data.ts [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "basePath",
+    ()=>basePath,
+    "cv",
+    ()=>cv,
+    "email",
+    ()=>email,
+    "experience",
+    ()=>experience,
+    "github",
+    ()=>github,
+    "projects",
+    ()=>projects,
+    "skills",
+    ()=>skills,
+    "status",
+    ()=>status,
+    "telegram",
+    ()=>telegram,
+    "workflow",
+    ()=>workflow
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$build$2f$polyfills$2f$process$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = /*#__PURE__*/ __turbopack_context__.i("[project]/node_modules/next/dist/build/polyfills/process.js [app-client] (ecmascript)");
+const basePath = '/portfolio';
+const cv = basePath + '/mycv.pdf';
+const email = 'vinseylaorn@gmail.com';
+const github = 'https://github.com/vinseylaorn';
+const telegram = 'https://t.me/ornvinseyla';
+const status = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$build$2f$polyfills$2f$process$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].env.NEXT_PUBLIC_PROFILE_STATUS || '';
+const skills = [
+    {
+        name: 'Frontend development',
+        tools: [
+            'HTML5',
+            'CSS',
+            'JavaScript',
+            'TypeScript',
+            'Vue.js',
+            'Nuxt.js',
+            'React',
+            'Next.js',
+            'Tailwind CSS'
+        ]
+    },
+    {
+        name: 'Backend development',
+        tools: [
+            'PHP',
+            'Laravel',
+            'Java',
+            'Spring Boot',
+            'REST APIs'
+        ]
+    },
+    {
+        name: 'Database & data management',
+        tools: [
+            'MySQL',
+            'PostgreSQL',
+            'Database design',
+            'Entity relationship diagrams'
+        ]
+    },
+    {
+        name: 'DevOps & deployment',
+        tools: [
+            'Git',
+            'GitHub',
+            'Docker',
+            'Vercel',
+            'Hostinger',
+            'GitHub Pages'
+        ]
+    },
+    {
+        name: 'AI-assisted development',
+        tools: [
+            'ChatGPT',
+            'Claude',
+            'Gemini',
+            'DeepSeek',
+            'v0'
+        ]
+    },
+    {
+        name: 'System design & engineering tools',
+        tools: [
+            'draw.io',
+            'dbdiagram.io',
+            'System architecture',
+            'Database modeling',
+            'Postman',
+            'VS Code',
+            'Figma',
+            'Canva'
+        ]
+    }
+];
+const projects = [
+    {
+        slug: 'retail-management',
+        group: 'retail',
+        name: 'Retail Management System',
+        category: 'Retail operations',
+        role: 'Full-stack development',
+        status: 'In development',
+        categories: [
+            'Full-Stack',
+            'Frontend',
+            'Backend'
+        ],
+        summary: 'A shared workspace for branch teams to manage products, ring up sales, and track orders from one dashboard.',
+        tech: [
+            'Laravel',
+            'Next.js',
+            'TypeScript',
+            'MySQL'
+        ],
+        features: [
+            'Sales dashboard',
+            'Product catalog',
+            'Point of sale',
+            'Order management',
+            'Branch management',
+            'User management',
+            'Roles and permissions',
+            'Sales reports'
+        ],
+        work: [
+            'Designed the system architecture and database structure.',
+            'Developed the Laravel REST APIs, authentication, and business logic.',
+            'Built reusable Next.js interfaces in TypeScript.'
+        ],
+        takeaway: 'A sales total needs context. The branch dashboard and the company-wide report give the same kinds of records different scopes, so the interface needs to make that scope visible.',
+        problem: 'A cashier needs to take an order at one branch. A manager needs to understand sales across branches. Both depend on the same product and order records.',
+        solution: 'The point of sale, catalog, and reporting dashboard share a backend. Branch management and role-based permissions support the different tasks people perform.',
+        architecture: 'The Next.js interface calls Laravel REST endpoints. Laravel handles authentication and business rules and persists retail records in MySQL.',
+        data: 'The database design covers products, orders, branches, users, and permissions. These records support both checkout and sales reporting.'
+    },
+    {
+        slug: 'restaurant-management',
+        group: 'rms',
+        name: 'Restaurant Management System',
+        category: 'Hospitality software',
+        role: 'Frontend & API integration',
+        categories: [
+            'Full-Stack',
+            'Frontend',
+            'Integration'
+        ],
+        summary: 'A restaurant workspace that connects table service, orders, inventory, and payment collection.',
+        tech: [
+            'Next.js',
+            'TypeScript',
+            'Tailwind CSS',
+            'Laravel',
+            'MySQL'
+        ],
+        features: [
+            'Point of sale',
+            'Table management',
+            'Order management',
+            'Menu management',
+            'Inventory management',
+            'Reports',
+            'Authentication and permissions'
+        ],
+        work: [
+            'Designed and developed the frontend interfaces.',
+            'Implemented application features and connected them to backend APIs.',
+            'Worked on the system structure and user experience.'
+        ],
+        takeaway: 'Table selection, order entry, and payment form one service flow. Keeping the current table and order visible helps staff check what they are about to charge.',
+        problem: 'Taking a table order involves finding the table, selecting menu items, and collecting payment. Staff need to carry the order through each step.',
+        solution: 'The POS interface connects table selection, order entry, and payment. A separate management interface brings menu items, stock, and reports together.',
+        architecture: 'Next.js and TypeScript power the interfaces, with Tailwind CSS for styling. The frontend integrates with Laravel APIs backed by MySQL.',
+        data: 'The application works with tables, menu items, stock, orders, and payments. The management views expose these records to restaurant staff.'
+    },
+    {
+        slug: 'developer-portfolio',
+        group: 'portfolio',
+        name: 'Personal Developer Portfolio',
+        category: 'Web development & deployment',
+        role: 'Frontend development',
+        status: 'Live',
+        categories: [
+            'Frontend',
+            'Deployment'
+        ],
+        summary: 'A developer portfolio built with Next.js and delivered to GitHub Pages through a repeatable build and release workflow.',
+        tech: [
+            'Next.js',
+            'TypeScript',
+            'Tailwind CSS',
+            'GitHub Actions'
+        ],
+        features: [
+            'Static site generation',
+            'Project galleries',
+            'Responsive navigation',
+            'CV download',
+            'Email draft form'
+        ],
+        work: [
+            'Built a responsive portfolio with Next.js and TypeScript.',
+            'Organized project screenshots, technical skills, and professional experience into one site.'
+        ],
+        problem: 'Recruiters need a quick way to review real work, understand the developer’s contribution, and find a CV.',
+        solution: 'The portfolio pairs project screenshots with responsibilities and technical details, alongside a downloadable CV and direct contact options.',
+        architecture: 'Next.js exports HTML at build time. React handles interactions such as filtering projects and browsing screenshots in the visitor’s browser.',
+        data: 'Project and profile content live in typed source files. Images and the CV ship as static assets alongside the pages.',
+        deployment: 'On a push to main or a manual run, GitHub Actions installs the locked dependencies with npm ci on Node.js 22, builds the static site, and uploads the out directory. A deployment job publishes that artifact to GitHub Pages.',
+        takeaway: 'GitHub Pages serves this project under /portfolio/. Testing links and downloads at that same path catches mistakes that a root-only preview would miss.',
+        repo: github + '/portfolio',
+        demo: 'https://vinseylaorn.github.io/portfolio/'
+    }
+];
+const experience = [
+    {
+        company: 'CamSME Solution',
+        role: 'Software Developer',
+        date: 'June 2025 – Present',
+        description: 'Develop frontend and backend features, build APIs, and integrate application components. Work across database logic, deployment, hosting, and ongoing maintenance.'
+    },
+    {
+        company: 'IT Khmer',
+        role: 'Frontend Developer',
+        date: 'November 2024 – May 2025',
+        description: 'Designed interfaces and forms, developed reusable frontend components, and improved usability.'
+    }
+];
+const workflow = [
+    [
+        'Requirements analysis',
+        'Identify the people, tasks, and constraints behind the feature.'
+    ],
+    [
+        'System architecture',
+        'Map components and their boundaries in draw.io.'
+    ],
+    [
+        'Database design',
+        'Model entities and relationships in dbdiagram.io.'
+    ],
+    [
+        'Frontend & backend',
+        'Build the interface, application logic, and APIs together.'
+    ],
+    [
+        'Testing & code review',
+        'Check user flows and API responses, then review the changes.'
+    ],
+    [
+        'Version control',
+        'Track changes with Git and review the history in GitHub.'
+    ],
+    [
+        'Deployment',
+        'Package with Docker or deploy to Vercel or Hostinger, depending on the project.'
+    ],
+    [
+        'Monitoring & maintenance',
+        'Follow up on reported issues and maintain the running application.'
+    ]
+];
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+]);
+
+//# sourceMappingURL=src_12-1hpu0l3ju7._.js.map

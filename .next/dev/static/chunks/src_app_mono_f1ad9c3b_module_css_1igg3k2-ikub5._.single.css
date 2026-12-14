@@ -1,0 +1,26 @@
+/* [project]/src/app/mono_f1ad9c3b.module.css [app-client] (css) */
+@font-face {
+  font-family: mono;
+  src: url("../media/geist_mono_latin-s.3f30ggp2vw8zj.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 100 900;
+}
+
+@font-face {
+  font-family: mono Fallback;
+  src: local(Arial);
+  ascent-override: 76.43%;
+  descent-override: 22.43%;
+  line-gap-override: 0.0%;
+  size-adjust: 131.49%;
+}
+
+.mono_f1ad9c3b-module__wB44lG__className {
+  font-family: mono, mono Fallback;
+}
+
+.mono_f1ad9c3b-module__wB44lG__variable {
+  --font-mono: "mono", "mono Fallback";
+}
+
+/*# sourceMappingURL=src_app_mono_f1ad9c3b_module_css_1igg3k2-ikub5._.single.css.map*/

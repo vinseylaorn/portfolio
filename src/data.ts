@@ -1,17 +1,191 @@
-export const email='vinseylaorn@gmail.com'
-export const github='https://github.com/vinseylaorn'
-export const telegram='https://t.me/ornvinseyla'
-export const status=process.env.NEXT_PUBLIC_PROFILE_STATUS || ''
-export const skills=[
- ['Frontend development','Next.js · Nuxt · Vue.js · React · JavaScript · TypeScript · HTML · CSS'],
- ['Backend development','Laravel · PHP · Spring Boot · Java · REST API'],
- ['Database','MySQL · PostgreSQL · Database Design · ERD'],
- ['Development tools','Git · GitHub · Docker · Postman · VS Code'],
- ['Design & architecture','Figma · Canva · draw.io · dbdiagram'],
- ['AI development tools','ChatGPT · Claude · DeepSeek · Gemini · v0'],
- ['Hosting & Deployment','Hostinger · Vercel · GitHub Pages']
+export const basePath = '/portfolio'
+export const cv = basePath + '/mycv.pdf'
+export const email = 'vinseylaorn@gmail.com'
+export const github = 'https://github.com/vinseylaorn'
+export const telegram = 'https://t.me/ornvinseyla'
+export const status = process.env.NEXT_PUBLIC_PROFILE_STATUS || ''
+
+export const skills = [
+  {
+    name: 'Frontend development',
+    tools: ['HTML5', 'CSS', 'JavaScript', 'TypeScript', 'Vue.js', 'Nuxt.js', 'React', 'Next.js', 'Tailwind CSS'],
+  },
+  { name: 'Backend development', tools: ['PHP', 'Laravel', 'Java', 'Spring Boot', 'REST APIs'] },
+  {
+    name: 'Database & data management',
+    tools: ['MySQL', 'PostgreSQL', 'Database design', 'Entity relationship diagrams'],
+  },
+  { name: 'DevOps & deployment', tools: ['Git', 'GitHub', 'Docker', 'Vercel', 'Hostinger', 'GitHub Pages'] },
+  { name: 'AI-assisted development', tools: ['ChatGPT', 'Claude', 'Gemini', 'DeepSeek', 'v0'] },
+  {
+    name: 'System design & engineering tools',
+    tools: [
+      'draw.io',
+      'dbdiagram.io',
+      'System architecture',
+      'Database modeling',
+      'Postman',
+      'VS Code',
+      'Figma',
+      'Canva',
+    ],
+  },
 ]
-export const projects=[
- {name:'Retail Management System',summary:'A centralized platform for managing products, sales, orders, users, branches, and daily retail operations.',tech:['Laravel','Next.js','TypeScript','MySQL'],status:'In development',categories:['Full-Stack','Frontend','Backend'],features:['Dashboard and sales overview','Product management','Point of sale','Order management','Branch management','User management','Roles and permissions','Sales reports'],work:['Designed the system architecture and database structure.','Developed Laravel REST APIs and implemented authentication and business logic.','Built reusable Next.js and TypeScript interfaces.']},
- {name:'Restaurant Management System',summary:'A restaurant application that connects point of sale, orders, products, inventory, and management workflows.',tech:['Next.js','TypeScript','Tailwind CSS','Laravel','MySQL'],status:'',categories:['Full-Stack','Frontend','Integration'],features:['Point of sale','Order management','Product management','Inventory management','Dashboard and reports','User authentication','Permissions'],work:['Designed and developed frontend interfaces.','Implemented application features and integrated backend APIs.','Worked on system structure and user experience.']}
+
+export type Project = {
+  slug: string
+  group: 'retail' | 'rms' | 'portfolio'
+  name: string
+  category: string
+  summary: string
+  role: string
+  status?: string
+  categories: string[]
+  tech: string[]
+  features: string[]
+  work: string[]
+  problem: string
+  solution: string
+  architecture: string
+  data: string
+  takeaway: string
+  deployment?: string
+  repo?: string
+  demo?: string
+}
+
+export const projects: Project[] = [
+  {
+    slug: 'retail-management',
+    group: 'retail',
+    name: 'Retail Management System',
+    category: 'Retail operations',
+    role: 'Full-stack development',
+    status: 'In development',
+    categories: ['Full-Stack', 'Frontend', 'Backend'],
+    summary:
+      'A shared workspace for branch teams to manage products, ring up sales, and track orders from one dashboard.',
+    tech: ['Laravel', 'Next.js', 'TypeScript', 'MySQL'],
+    features: [
+      'Sales dashboard',
+      'Product catalog',
+      'Point of sale',
+      'Order management',
+      'Branch management',
+      'User management',
+      'Roles and permissions',
+      'Sales reports',
+    ],
+    work: [
+      'Designed the system architecture and database structure.',
+      'Developed the Laravel REST APIs, authentication, and business logic.',
+      'Built reusable Next.js interfaces in TypeScript.',
+    ],
+    takeaway:
+      'A sales total needs context. The branch dashboard and the company-wide report give the same kinds of records different scopes, so the interface needs to make that scope visible.',
+    problem:
+      'A cashier needs to take an order at one branch. A manager needs to understand sales across branches. Both depend on the same product and order records.',
+    solution:
+      'The point of sale, catalog, and reporting dashboard share a backend. Branch management and role-based permissions support the different tasks people perform.',
+    architecture:
+      'The Next.js interface calls Laravel REST endpoints. Laravel handles authentication and business rules and persists retail records in MySQL.',
+    data: 'The database design covers products, orders, branches, users, and permissions. These records support both checkout and sales reporting.',
+  },
+  {
+    slug: 'restaurant-management',
+    group: 'rms',
+    name: 'Restaurant Management System',
+    category: 'Hospitality software',
+    role: 'Frontend & API integration',
+    categories: ['Full-Stack', 'Frontend', 'Integration'],
+    summary: 'A restaurant workspace that connects table service, orders, inventory, and payment collection.',
+    tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Laravel', 'MySQL'],
+    features: [
+      'Point of sale',
+      'Table management',
+      'Order management',
+      'Menu management',
+      'Inventory management',
+      'Reports',
+      'Authentication and permissions',
+    ],
+    work: [
+      'Designed and developed the frontend interfaces.',
+      'Implemented application features and connected them to backend APIs.',
+      'Worked on the system structure and user experience.',
+    ],
+    takeaway:
+      'Table selection, order entry, and payment form one service flow. Keeping the current table and order visible helps staff check what they are about to charge.',
+    problem:
+      'Taking a table order involves finding the table, selecting menu items, and collecting payment. Staff need to carry the order through each step.',
+    solution:
+      'The POS interface connects table selection, order entry, and payment. A separate management interface brings menu items, stock, and reports together.',
+    architecture:
+      'Next.js and TypeScript power the interfaces, with Tailwind CSS for styling. The frontend integrates with Laravel APIs backed by MySQL.',
+    data: 'The application works with tables, menu items, stock, orders, and payments. The management views expose these records to restaurant staff.',
+  },
+  {
+    slug: 'developer-portfolio',
+    group: 'portfolio',
+    name: 'Personal Developer Portfolio',
+    category: 'Web development & deployment',
+    role: 'Frontend development',
+    status: 'Live',
+    categories: ['Frontend', 'Deployment'],
+    summary:
+      'A developer portfolio built with Next.js and delivered to GitHub Pages through a repeatable build and release workflow.',
+    tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'GitHub Actions'],
+    features: [
+      'Static site generation',
+      'Project galleries',
+      'Responsive navigation',
+      'CV download',
+      'Email draft form',
+    ],
+    work: [
+      'Built a responsive portfolio with Next.js and TypeScript.',
+      'Organized project screenshots, technical skills, and professional experience into one site.',
+    ],
+    problem:
+      'Recruiters need a quick way to review real work, understand the developer’s contribution, and find a CV.',
+    solution:
+      'The portfolio pairs project screenshots with responsibilities and technical details, alongside a downloadable CV and direct contact options.',
+    architecture:
+      'Next.js exports HTML at build time. React handles interactions such as filtering projects and browsing screenshots in the visitor’s browser.',
+    data: 'Project and profile content live in typed source files. Images and the CV ship as static assets alongside the pages.',
+    deployment:
+      'On a push to main or a manual run, GitHub Actions installs the locked dependencies with npm ci on Node.js 22, builds the static site, and uploads the out directory. A deployment job publishes that artifact to GitHub Pages.',
+    takeaway:
+      'GitHub Pages serves this project under /portfolio/. Testing links and downloads at that same path catches mistakes that a root-only preview would miss.',
+    repo: github + '/portfolio',
+    demo: 'https://vinseylaorn.github.io/portfolio/',
+  },
+]
+
+export const experience = [
+  {
+    company: 'CamSME Solution',
+    role: 'Software Developer',
+    date: 'June 2025 – Present',
+    description:
+      'Develop frontend and backend features, build APIs, and integrate application components. Work across database logic, deployment, hosting, and ongoing maintenance.',
+  },
+  {
+    company: 'IT Khmer',
+    role: 'Frontend Developer',
+    date: 'November 2024 – May 2025',
+    description:
+      'Designed interfaces and forms, developed reusable frontend components, and improved usability.',
+  },
+]
+
+export const workflow = [
+  ['Requirements analysis', 'Identify the people, tasks, and constraints behind the feature.'],
+  ['System architecture', 'Map components and their boundaries in draw.io.'],
+  ['Database design', 'Model entities and relationships in dbdiagram.io.'],
+  ['Frontend & backend', 'Build the interface, application logic, and APIs together.'],
+  ['Testing & code review', 'Check user flows and API responses, then review the changes.'],
+  ['Version control', 'Track changes with Git and review the history in GitHub.'],
+  ['Deployment', 'Package with Docker or deploy to Vercel or Hostinger, depending on the project.'],
+  ['Monitoring & maintenance', 'Follow up on reported issues and maintain the running application.'],
 ]

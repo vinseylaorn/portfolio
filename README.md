@@ -1,10 +1,9 @@
 # Orn Vinseyla portfolio
 
-Run npm ci and npm run dev, then open the local URL printed by Next.js.
-Run npm run build to type-check and export the production website into out/.
+Run `npm ci` and `npm run dev`, then open `/portfolio/` on the local Next.js server. Run `npm run build` to export the home page and project case studies into `out/`. The GitHub Pages workflow publishes that directory.
 
-Edit src/data.ts for contact details, skills and project information. Change the professional timeline in src/app/page.tsx. The downloadable PDF in public/ was composed from the supplied profile. The hero and About section use the portrait at public/images/profile.jpg. Add authentic project captures, repository links and demo URLs when available.
+Edit `src/data.ts` for contact details, skills, work history, workflow stages, and projects. The downloadable CV lives in `public/mycv.pdf`. The portrait and project screenshots are in `public/images/`.
 
-Set NEXT_PUBLIC_PROFILE_STATUS before building to display a confirmed status. The default is empty. For a custom domain, update NEXT_PUBLIC_SITE_URL, public/sitemap.xml and public/robots.txt.
+The site follows the visitor’s system color preference and remembers a manual theme selection. Set `NEXT_PUBLIC_PROFILE_STATUS` at build time to display a confirmed availability status. `NEXT_PUBLIC_SITE_URL` overrides the GitHub Pages URL used for canonical links, sharing previews, robots, and the sitemap. An origin uses the configured portfolio path. A URL with a path uses that path.
 
-The contact form validates required fields and email syntax, then opens the visitor's email app with a draft. The visitor sends the message there. To deliver directly, configure a server-side email provider, verify a sender domain and store its API key as a server secret. Connect the form to a server endpoint that validates input, rate-limits requests and reports the provider result. The current static export requires an external endpoint for this configuration.
+The contact form validates the visitor’s details and opens an email draft in their email app. The visitor reviews and sends it there.

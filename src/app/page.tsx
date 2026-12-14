@@ -1,175 +1,81 @@
+import Image from 'next/image'
 import {
-  Blocks,
-  Cloud,
-  CodeXml,
+  ArrowDown,
+  ArrowRight,
+  ArrowUp,
+  Boxes,
+  Braces,
+  ClipboardList,
+  CloudUpload,
   Database,
   Download,
-  FolderOpen,
-  GraduationCap,
-  Layers3,
+  GitBranch,
   Mail,
   MapPin,
   Monitor,
   Network,
-  PenTool,
+  Radio,
+  ScanLine,
   Server,
   Sparkles,
-  Terminal,
-  Wrench,
-  type LucideIcon,
 } from 'lucide-react'
-import Image from 'next/image'
-import { ContactForm, Nav, Projects } from '../components/Controls'
+import { ContactForm, Nav } from '../components/Controls'
+import Projects from '../components/Projects'
 import SocialLinks from '../components/SocialLinks'
-import { email, skills, status } from '../data'
+import Stack from '../components/Stack'
+import { TechMark, Wordmark } from '../components/TechMark'
+import { basePath, cv, email, experience, skills, status, workflow } from '../data'
 
-/* -------------------------------------------------------------------------- */
-/*  Constants                                                                 */
-/* -------------------------------------------------------------------------- */
-
-const PROFILE_IMAGE = '/portfolio/images/profile.jpg'
-const SEPARATOR = ' · '
-
-const SKILL_ICONS: LucideIcon[] = [Monitor, Server, Database, Wrench, PenTool, Sparkles, Cloud]
-
-const CORE_STACK: { label: string; Icon: LucideIcon }[] = [
-  { label: 'Next.js', Icon: Layers3 },
-  { label: 'TypeScript', Icon: CodeXml },
-  { label: 'Laravel', Icon: Blocks },
-  { label: 'MySQL', Icon: Database },
-]
-
-const EXPERIENCES = [
-  {
-    company: 'CamSME Solution',
-    role: 'Software Developer',
-    date: 'June 2025 – Present',
-    description:
-      'Developed frontend and backend features for web applications. Built and maintained software systems, developed APIs, and integrated application components. Worked with databases and application logic, managed deployment and hosting, and participated in system development and maintenance.',
-  },
-  {
-    company: 'IT Khmer',
-    role: 'Frontend Developer',
-    date: 'November 2024 – May 2025',
-    description:
-      'Designed user interfaces and forms, developed frontend components, and improved usability and user experience.',
-  },
-]
-
-const WORKFLOW = [
-  {
-    name: 'API & integration',
-    items: 'REST API development · API integration · Telegram bot integration · Exchange rate data integration',
-  },
-  {
-    name: 'System design',
-    items: 'Database design · ERD design · System architecture · API architecture',
-  },
-  {
-    name: 'Tools',
-    items: 'draw.io · dbdiagram · Figma · Canva · Postman · Git · GitHub · Docker',
-  },
-]
-
-const EDUCATION_TAGS = ['Web Development', 'Database Management', 'Software Engineering', 'Programming']
-
-const SOFT_SKILLS =
-  'Problem Solving · Teamwork · Communication · Self-Learning · Adaptability · Responsibility · Time Management · Willingness to Learn'
-
-/* -------------------------------------------------------------------------- */
-/*  Small shared components                                                   */
-/* -------------------------------------------------------------------------- */
-
-function Tags({ items }: { items: string[] }) {
-  return (
-    <div className="tags">
-      {items.map((item) => (
-        <span key={item}>{item}</span>
-      ))}
-    </div>
-  )
-}
-
-function Section({ id, className = '', children }: { id?: string; className?: string; children: React.ReactNode }) {
-  return (
-    <section id={id} className={`wrap section ${className}`.trim()}>
-      {children}
-    </section>
-  )
-}
-
-/* -------------------------------------------------------------------------- */
-/*  Sections                                                                  */
-/* -------------------------------------------------------------------------- */
+const categoryIcons = [Monitor, Server, Database, CloudUpload, Sparkles, Boxes]
+const stageIcons = [ClipboardList, Network, Database, Braces, ScanLine, GitBranch, CloudUpload, Radio]
 
 function Hero() {
   return (
     <section id="home" className="hero">
-      <div className="wrap">
-        <div className="heroGrid">
-          <div>
-            <div className="file intro">
-              <Terminal size={17} /> Developer portfolio
-            </div>
-
-            <h1>
-              <span>Hi, I’m</span>ORN
-              <br />
-              <strong>VINSEYLA</strong>
-              <span className="period">.</span>
-            </h1>
-
-            <div className="role">
-              <CodeXml /> Full-Stack Web Developer
-            </div>
-
-            <p className="lead">
-              I'm a Full-Stack Web Developer focused on building modern web applications, scalable backend
-              systems, and user-friendly digital experiences.
-            </p>
-
-            <div className="heroButtons">
-              <a className="primary" href="#projects">
-                <FolderOpen />
-                View Projects
-              </a>
-              <a className="secondary" href="#contact">
-                <Mail />
-                Contact Me
-              </a>
-            </div>
-
-            <div className="meta">
+      <div className="wrap hero-grid">
+        <div className="hero-copy">
+          <div className="identity">
+            <Image src={basePath + '/images/avatar.webp'} width={48} height={48} alt="" />
+            <div>
+              <strong>Orn Vinseyla</strong>
               <span>
-                <MapPin /> Phnom Penh, Cambodia
+                <MapPin size={12} /> Phnom Penh, Cambodia
               </span>
-              <a href="/portfolio/mycv.pdf" download>
-                <Download /> Download CV
-              </a>
             </div>
-
-            {status && <small>{status}</small>}
           </div>
-
-          <figure className="portrait-frame">
-            <Image
-              className="hero-portrait"
-              src={PROFILE_IMAGE}
-              width={1401}
-              height={1920}
-              preload
-              alt="Orn Vinseyla wearing a navy suit"
-            />
-          </figure>
+          <h1>
+            Building digital products.
+            <br />
+            <em>From code to cloud.</em>
+          </h1>
+          <p className="role">
+            Full-Stack Developer <span>/</span> DevOps &amp; AI-Assisted Development
+          </p>
+          <p className="lead">
+            I build web applications from the interface to the database, and take care of the infrastructure
+            that keeps them running.
+          </p>
+          {status && <p className="status">{status}</p>}
+          <div className="hero-actions">
+            <a className="button primary" href="#projects">
+              Explore my work <ArrowDown />
+            </a>
+            <a className="button secondary" href={cv} download>
+              <Download /> Download CV
+            </a>
+          </div>
+          <SocialLinks includeEmail />
         </div>
-
-        <div className="techline">
-          <span>CORE STACK</span>
-          {CORE_STACK.map(({ label, Icon }) => (
-            <strong key={label}>
-              <Icon />
-              {label}
-            </strong>
+        <Stack />
+      </div>
+      <div className="stack-band">
+        <div className="wrap core-stack">
+          <span className="mono-label">Core stack</span>
+          {['Next.js', 'Vue.js', 'Nuxt.js', 'TypeScript', 'Laravel', 'MySQL', 'Docker', 'GitHub'].map((name) => (
+            <span className="core-tech" key={name}>
+              <TechMark name={name} />
+              {name}
+            </span>
           ))}
         </div>
       </div>
@@ -179,163 +85,124 @@ function Hero() {
 
 function About() {
   return (
-    <Section id="about" className="about">
-      <div>
-        <h2>About Me</h2>
-        <div className="profile">
-          <Image className="profile-avatar" src={PROFILE_IMAGE} width={54} height={54} alt="" />
-          <div>
-            <b>Orn Vinseyla</b>
-            <small>Phnom Penh, Cambodia</small>
-          </div>
-        </div>
+    <section id="about" className="section wrap about">
+      <div className="portrait">
+        <Image
+          src={basePath + '/images/portrait.webp'}
+          width={520}
+          height={713}
+          alt="Orn Vinseyla wearing a navy suit"
+        />
       </div>
-
       <div>
+        <h2>About me</h2>
+        <p className="about-lead">I’m Orn, a full-stack developer based in Phnom Penh.</p>
         <p>
-          I am a Full-Stack Web Developer with practical experience working on web applications and software
-          development projects. My technical interests include frontend development, backend engineering,
-          database design, API integration, and software architecture.
+          I work across the layers of a web application, from designing a database and its APIs to building
+          the screens people use every day. My projects include retail and restaurant systems, Telegram bot
+          integration, and exchange-rate data integration.
         </p>
         <p>
-          I enjoy building useful applications, solving technical challenges, exploring new technologies, and
-          continuously improving my development skills.
+          I use AI tools to explore approaches and review ideas. I test the result, work through deployment
+          issues, and carry what I learn into the next release.
         </p>
-        <p>
-          My goal is to become a professional software developer and contribute to building reliable, scalable,
-          and user-friendly software solutions.
-        </p>
+        <a className="text-link" href="#experience">
+          Work experience <ArrowRight size={16} />
+        </a>
       </div>
-    </Section>
+    </section>
   )
 }
 
 function Skills() {
   return (
-    <Section id="skills">
-      <h2>Technical Skills</h2>
-      <div className="three">
-        {skills.map(([name, items], i) => {
-          const Icon = SKILL_ICONS[i]
-          return (
-            <article className="card" key={name}>
-              <Icon />
-              <h3>{name}</h3>
-              <Tags items={items.split(SEPARATOR)} />
-            </article>
-          )
-        })}
+    <section id="skills" className="section surface-section">
+      <div className="wrap">
+        <h2>Tech stack</h2>
+        <div className="skill-grid">
+          {skills.map(({ name, tools }, index) => {
+            const Icon = categoryIcons[index]
+            return (
+              <article key={name} className="skill-card">
+                <Icon className="section-icon" aria-hidden="true" />
+                <h3>{name}</h3>
+                <ul className="skill-tools">
+                  {tools.map((tool) => (
+                    <li key={tool}>
+                      <TechMark name={tool} />
+                      {tool}
+                    </li>
+                  ))}
+                </ul>
+              </article>
+            )
+          })}
+        </div>
       </div>
-    </Section>
-  )
-}
-
-function FeaturedProjects() {
-  return (
-    <Section id="projects">
-      <h2>Featured Projects</h2>
-      <Projects />
-    </Section>
-  )
-}
-
-function Experience() {
-  return (
-    <Section id="experience">
-      <h2>Professional Experience</h2>
-      {EXPERIENCES.map(({ company, role, date, description }) => (
-        <article className="timeline" key={company}>
-          <small>{date}</small>
-          <div>
-            <h3>{role}</h3>
-            <b>{company}</b>
-            <p>{description}</p>
-          </div>
-        </article>
-      ))}
-    </Section>
+    </section>
   )
 }
 
 function Workflow() {
   return (
-    <Section>
-      <h2>Integrations &amp; Development Workflow</h2>
-      <div className="three">
-        {WORKFLOW.map(({ name, items }) => (
-          <article className="card" key={name}>
-            <Network />
-            <h3>{name}</h3>
-            <Tags items={items.split(SEPARATOR)} />
-          </article>
-        ))}
-      </div>
-    </Section>
+    <section className="wrap section">
+      <h2>How I Build Software</h2>
+      <ol className="workflow">
+        {workflow.map(([name, detail], index) => {
+          const Icon = stageIcons[index]
+          return (
+            <li key={name}>
+              <span className="stage-icon">
+                <Icon size={18} />
+              </span>
+              <h3>{name}</h3>
+              <p>{detail}</p>
+            </li>
+          )
+        })}
+      </ol>
+    </section>
   )
 }
 
-function Education() {
+function Experience() {
   return (
-    <Section>
-      <h2>Education &amp; Skills</h2>
-      <div className="two">
-        <article className="card">
-          <GraduationCap />
-          <h3>University of South-East Asia</h3>
-          <b>Information Technology</b>
-          <small>2022 – 2026</small>
-          <Tags items={EDUCATION_TAGS} />
-        </article>
-
-        <article className="card">
-          <h3>Languages</h3>
-          <p>Khmer — Native · English — Medium</p>
-          <h3>Soft skills</h3>
-          <Tags items={SOFT_SKILLS.split(SEPARATOR)} />
-        </article>
-      </div>
-    </Section>
-  )
-}
-
-function Contact() {
-  return (
-    <Section id="contact" className="two">
-      <div>
-        <h2>Let’s Build Something Together</h2>
-        <p>
-          I'm interested in software development opportunities, collaboration, and building useful digital
-          solutions. Feel free to contact me.
-        </p>
-        <a className="email contact-email" href={`mailto:${email}`}>
-          <Mail size={18} aria-hidden="true" />
-          {email}
-        </a>
-        <SocialLinks />
-      </div>
-      <ContactForm />
-    </Section>
-  )
-}
-
-function Footer() {
-  return (
-    <footer>
-      <div className="wrap footer-row">
-        <div className="footer-person">
-          <Image className="profile-avatar" src={PROFILE_IMAGE} width={48} height={48} alt="" />
-          <div>
-            <strong>Orn Vinseyla</strong>
-            <small>Full-Stack Web Developer</small>
+    <section id="experience" className="surface-section section">
+      <div className="wrap history">
+        <div>
+          <h2>Work experience</h2>
+          <div className="timeline">
+            {experience.map((job) => (
+              <article key={job.company}>
+                <span className="date">{job.date}</span>
+                <h3>{job.role}</h3>
+                <strong>{job.company}</strong>
+                <p>{job.description}</p>
+              </article>
+            ))}
           </div>
         </div>
-
-        <div className="footer-end">
-          <small>© {new Date().getFullYear()}</small>
-          <SocialLinks compact />
+        <div>
+          <h2>Education</h2>
+          <div className="timeline">
+            <article>
+              <span className="date">2022 – 2026</span>
+              <h3>Bachelor’s in Information Technology</h3>
+              <strong>University of South-East Asia</strong>
+              <p>Web development, database management, software engineering, and programming.</p>
+            </article>
+          </div>
+          <details className="more-skills">
+            <summary>Languages &amp; professional skills</summary>
+            <p>Khmer (native) · English (intermediate)</p>
+            <p>
+              Problem-solving, teamwork, communication, independent learning, adaptability, responsibility,
+              and time management.
+            </p>
+          </details>
         </div>
       </div>
-    </footer>
+    </section>
   )
 }
 
@@ -346,19 +213,47 @@ export default function Page() {
         Skip to content
       </a>
       <Nav />
-
       <main id="main">
         <Hero />
+        <section id="projects" className="section wrap projects">
+          <h2>Featured projects</h2>
+          <Projects />
+        </section>
         <About />
         <Skills />
-        <FeaturedProjects />
-        <Experience />
         <Workflow />
-        <Education />
-        <Contact />
+        <Experience />
+        <section id="contact" className="section wrap contact">
+          <div>
+            <h2>Let’s build something together.</h2>
+            <p>
+              I’m interested in software development opportunities and collaborations. Tell me what you’re
+              working on.
+            </p>
+            <a className="email" href={'mailto:' + email}>
+              <Mail size={18} />
+              {email}
+            </a>
+            <SocialLinks />
+            <a className="text-link" href={cv} download>
+              <Download size={16} /> Download CV
+            </a>
+          </div>
+          <ContactForm />
+        </section>
       </main>
-
-      <Footer />
+      <footer>
+        <div className="wrap footer-row">
+          <a className="brand" href="#home" aria-label="Vinseyla.dev home">
+            <Wordmark />
+          </a>
+          <small>© {new Date().getFullYear()} Orn Vinseyla</small>
+          <SocialLinks compact />
+          <a className="back-top" href="#home">
+            Back to top <ArrowUp size={15} />
+          </a>
+        </div>
+      </footer>
     </>
   )
 }
