@@ -45,7 +45,7 @@ export function TechMark({ name }: { name: string }) {
 export function Wordmark() {
   return (
     <>
-      <Image className="brand-avatar" src={basePath + '/images/avatar.webp'} width={36} height={36} alt="" />
+      <Image className="brand-avatar rounded-lg" src={basePath + '/images/avatar.webp'} width={36} height={36} alt="" />
       <span>
         vinseyla<span className="brand-domain">.dev</span>
       </span>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 136" fill="none">
+  <defs>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#284f91"/>
+      <stop offset="1" stop-color="#10213e"/>
+    </linearGradient>
+    <linearGradient id="spire" x2="0" y2="1">
+      <stop stop-color="#74acff"/>
+      <stop offset="1" stop-color="#173665"/>
+    </linearGradient>
+    <pattern id="windows" width="7" height="9" patternUnits="userSpaceOnUse">
+      <path d="M2 2v4" stroke="#7cafff" opacity=".55" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="floors" width="10" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 2h10" stroke="#80aeff" opacity=".45"/>
+    </pattern>
+    <path id="star" fill="#b9daff" d="M0-4 1-1 4 0 1 1 0 4-1 1-4 0-1-1Z"/>
+    <g id="tower">
+      <path d="M0 0v-45h19V0" fill="url(#glass)" stroke="#5d8cd2"/>
+      <path d="M3-45v-4h12v4M15-45V0" stroke="#5d8cd2"/>
+      <path d="M2-42h11V0H2z" fill="url(#windows)"/>
+    </g>
+    <g id="roof" stroke-linejoin="round">
+      <path d="M-33 0q6 3 33-22Q27 3 33 0l-3 5h-60Z" fill="#183c74"/>
+      <path d="M-30 2h12L0-16 18 2h12M-14 3 0-11 14 3Z"/>
+      <path d="M-33 0l-2-5M33 0l2-5M0-22v-7"/>
+    </g>
+  </defs>
+  <!-- Night sky -->
+  <g fill="#83b7ff">
+    <circle cx="70" cy="66" r="1"/><circle cx="129" cy="27" r="1.3"/>
+    <circle cx="189" cy="16" r=".8"/><circle cx="237" cy="36" r="1"/>
+    <circle cx="281" cy="16" r="1.1"/><circle cx="365" cy="26" r="1"/>
+    <circle cx="392" cy="46" r=".9"/><circle cx="426" cy="14" r="1"/>
+    <circle cx="495" cy="39" r=".9"/><circle cx="560" cy="33" r="1.4"/>
+    <circle cx="598" cy="59" r="1"/>
+    <path d="M453 16a12 12 0 1 0 13 17 13 13 0 0 1-13-17" fill="#a7ceff"/>
+  </g>
+  <use href="#star" x="101" y="44"/><use href="#star" x="250" y="57"/>
+  <use href="#star" x="386" y="17"/><use href="#star" x="525" y="28"/>
+  <g stroke="#528df4" opacity=".27">
+    <circle cx="330" cy="114" r="92" stroke-dasharray="2 5"/>
+    <circle cx="330" cy="114" r="78"/>
+  </g>
+  <!-- Far bank -->
+  <path d="M7 115V99h24v-9h22v-9h20V71h12v9h18V62h19v20h20V58h20v33h41V62h17v16h22V66h17v20h21V74h14v18h16v8h41V74h12v9h18V62h20v24h37V71h24V53h18v34h21V61h20v26h25V72h18v13h28V73h15v18h24v8h22v16Z" fill="#1e3964"/>
+  <path d="M20 115V99h25V86h25v13h70V82h98v-9h20v14h89V79h37V65h15v30h65V61h15v39h56V78h24v13h40v10h39v14Z" fill="url(#windows)" opacity=".55"/>
+  <!-- Downtown -->
+  <use href="#tower" x="86" y="115"/>
+  <use href="#tower" transform="translate(114 115) scale(1.33 1.45)"/>
+  <use href="#tower" transform="translate(210 115) scale(1.25 .94)"/>
+  <use href="#tower" transform="translate(485 115) scale(1.42 1.23)"/>
+  <use href="#tower" transform="translate(559 115) scale(1.2 .87)"/>
+  <g stroke="#7eacfa" stroke-linejoin="round">
+    <path d="M152 115V54l30-32 9 9v84" fill="url(#glass)"/>
+    <path d="M152 54l30-32v93h-30Z" fill="url(#floors)"/>
+    <path d="M152 115q2-58 30-93M175 36v79M158 49v66" opacity=".85"/>
+    <path d="M189 115V74l9-8 9 8v41" fill="#173566"/>
+    <path d="M198 66V55m-5 22v38m5-38v38m5-38v38"/>
+    <path d="M518 115V49l19-8 12 8v66" fill="url(#glass)"/>
+    <path d="M518 49l19-8v74h-19Z" fill="url(#floors)"/>
+    <path d="M537 41v74m6-68v68m-17-71V34"/>
+  </g>
+  <!-- Royal Palace roofline -->
+  <g stroke="#86aff4" stroke-linejoin="round">
+    <path d="M383 115V98h80v17" fill="#132d55"/>
+    <path d="M388 99v16m9-16v16m10-16v16m9-16v16m14-16v16m9-16v16m9-16v16m10-16v16"/>
+    <use href="#roof" transform="translate(423 95) scale(1.38 1.05)"/>
+    <use href="#roof" transform="translate(423 84)"/>
+    <use href="#roof" transform="translate(423 74) scale(.65 .78)"/>
+    <path d="M418 59l5-24 5 24-5-4Z" fill="url(#spire)"/>
+    <path d="M419 53h8m-7-5h6m-3-13v-8"/>
+    <path d="M457 115V98h22v17m-27-17 16-18 16 18Zm16-18v-6" fill="#15315c"/>
+  </g>
+  <!-- Independence Monument -->
+  <g stroke="#a5cbff" stroke-linejoin="round" fill="url(#spire)">
+    <path d="M327 32l3-24 3 24m-6-7h6m-8 6h10"/>
+    <path d="M319 49l4-9 2-9 5-9 5 9 2 9 4 9Z"/>
+    <path d="M314 60l3-12 4-5 9-9 9 9 4 5 3 12Z"/>
+    <path d="M309 71l3-13 7-4 11-10 11 10 7 4 3 13Z"/>
+    <path d="M303 78l3-13 8 1 8-6 8-8 8 8 8 6 8-1 3 13Z"/>
+    <path d="M317 71l13-13 13 13m-19-19 6-11 6 11m-27 19v-9m42 9v-9"/>
+    <path d="M299 76h62l-5 6h-52Z"/>
+    <path d="M305 82h50v24h-50Z" fill="#173765"/>
+    <path d="M311 105V89l3-4 3 4v16m6 0V91q0-4 7-8 7 4 7 8v14m6 0V89l3-4 3 4v16" fill="#091427"/>
+    <path d="M302 106h56v4h-56zm-6 4h68v5h-68Z"/>
+  </g>
+  <g stroke="#588ad8" stroke-linejoin="round" fill="#10264a">
+    <path d="M30 115h40v-11h13v-7h28v18h12V92h16V81h19v34h24v-14h20v14h24v-13h22V91h23v24h26m67 0h128v-15h14V90h23v25h15v-12h10V91h13v24h9v-10h22v10h37"/>
+    <path d="M0 115h660m-590-6h35m38-23h10m-10 6h10m-10 6h10m-10 6h10m102-8h12m-12 6h12m244-6h14m-14 6h14m-14 6h14"/>
+  </g>
+  <g stroke="#83b9ff" stroke-linecap="round">
+    <path d="M84 119h58m13 0h30m28 0h44m42 0h61m41 0h52m31 0h38m11 0h49" opacity=".7"/>
+    <path d="M113 124h15m21 0h48m65 0h42m8 0h33m8 0h27m48 0h34m55 0h32m-389 5h14m137 0h34m67 0h15m75 0h23" opacity=".4"/>
+    <path d="M323 133h15m-170-1h12m264-3h19" opacity=".3"/>
+  </g>
+</svg>

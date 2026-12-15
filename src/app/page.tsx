@@ -19,7 +19,7 @@ import {
   Server,
   Sparkles,
 } from 'lucide-react'
-import { ContactForm, Nav } from '../components/Controls'
+import { ContactForm, Nav, PhnomPenhTime } from '../components/Controls'
 import Projects from '../components/Projects'
 import SocialLinks from '../components/SocialLinks'
 import Stack from '../components/Stack'
@@ -242,16 +242,32 @@ export default function Page() {
           <ContactForm />
         </section>
       </main>
-      <footer>
-        <div className="wrap footer-row">
-          <a className="brand" href="#home" aria-label="Vinseyla.dev home">
-            <Wordmark />
-          </a>
-          <small>© {new Date().getFullYear()} Orn Vinseyla</small>
-          <SocialLinks compact />
-          <a className="back-top" href="#home">
-            Back to top <ArrowUp size={15} />
-          </a>
+      <footer id="footer" className="site-footer">
+        <div className="wrap">
+          <div className="footer-main">
+            <a className="brand" href="#home" aria-label="Vinseyla.dev home">
+              <Wordmark />
+              <span className="footer-role">Full-Stack Developer</span>
+            </a>
+            <Image
+              className="skyline"
+              src={basePath + '/images/phnom-penh.svg'}
+              width={660}
+              height={136}
+              alt=""
+            />
+            <SocialLinks compact />
+          </div>
+          <div className="footer-meta">
+            <small>© {new Date().getFullYear()} Orn Vinseyla</small>
+            <span className="footer-location">
+              <MapPin size={14} aria-hidden="true" /> Phnom Penh, Cambodia
+              <PhnomPenhTime />
+            </span>
+            <a className="back-top" href="#home">
+              Back to top <ArrowUp size={16} aria-hidden="true" />
+            </a>
+          </div>
         </div>
       </footer>
     </>
